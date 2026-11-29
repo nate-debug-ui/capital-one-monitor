@@ -3470,34 +3470,6 @@
   },
   "previous": [
     {
-      "id": "6170761",
-      "name": "Michigan Wolverines at Ohio State Buckeyes Football",
-      "date": "Nov 28 • 12:00pm",
-      "location": "Ohio Stadium • Columbus, OH",
-      "url": "https://entertainment.capitalone.com/events/6170761"
-    },
-    {
-      "id": "7283682",
-      "name": "HELL'S KITCHEN at The National",
-      "date": "Nov 28 • 2:00pm",
-      "location": "National Theatre - DC • Washington DC, DC",
-      "url": "https://entertainment.capitalone.com/events/7283682"
-    },
-    {
-      "id": "7283684",
-      "name": "HELL'S KITCHEN at The National",
-      "date": "Nov 28 • 7:30pm",
-      "location": "National Theatre - DC • Washington DC, DC",
-      "url": "https://entertainment.capitalone.com/events/7283684"
-    },
-    {
-      "id": "7608256",
-      "name": "Washington vs Oregon (Cardholder Exclusive)",
-      "date": "Nov 28 • 11:59pm",
-      "location": "Autzen Stadium • Eugene, OR",
-      "url": "https://entertainment.capitalone.com/events/7608256"
-    },
-    {
       "id": "7283690",
       "name": "HELL'S KITCHEN at The National",
       "date": "Nov 29 • 2:00pm",
@@ -4502,11 +4474,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-11-28T23:47:43.257Z",
+  "lastSuccess": "2026-11-29T00:03:29.903Z",
   "lastError": {
     "at": "2026-10-11T19:07:20.344Z",
     "message": "locator.waitFor: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/events/\"]').first() to be visible\n"
   },
-  "lastPrimarySuccess": "2026-11-28T23:47:43.257Z",
+  "lastPrimarySuccess": "2026-11-29T00:03:29.903Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
