@@ -4474,11 +4474,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-11-29T14:47:49.080Z",
+  "lastSuccess": "2026-11-29T15:07:38.867Z",
   "lastError": {
     "at": "2026-10-11T19:07:20.344Z",
     "message": "locator.waitFor: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/events/\"]').first() to be visible\n"
   },
-  "lastPrimarySuccess": "2026-11-29T14:47:49.080Z",
+  "lastPrimarySuccess": "2026-11-29T15:07:38.867Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
