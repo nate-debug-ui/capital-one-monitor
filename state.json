@@ -4492,19 +4492,7 @@
       "url": "https://entertainment.capitalone.com/events/6752227"
     }
   ],
-  "pending": [
-    {
-      "key": "event-7930771",
-      "title": "New Capital One Exclusive: NCAA Womens Volleyball Tournament Eugene - Second Round (Date TBD) (If Necessary)",
-      "event": {
-        "id": "7930771",
-        "name": "NCAA Womens Volleyball Tournament Eugene - Second Round (Date TBD) (If Necessary)",
-        "date": "Dec 5 • 11:59pm",
-        "location": "Matthew Knight Arena • Eugene, OR",
-        "url": "https://entertainment.capitalone.com/events/7930771"
-      }
-    }
-  ],
+  "pending": [],
   "failures": 1,
   "failureEpisode": "2026-11-30T01:07:49.565Z",
   "lastSuccess": "2026-11-30T01:26:44.164Z",
