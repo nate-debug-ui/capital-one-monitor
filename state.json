@@ -3470,13 +3470,6 @@
   },
   "previous": [
     {
-      "id": "7283690",
-      "name": "HELL'S KITCHEN at The National",
-      "date": "Nov 29 • 2:00pm",
-      "location": "National Theatre - DC • Washington DC, DC",
-      "url": "https://entertainment.capitalone.com/events/7283690"
-    },
-    {
       "id": "7804932",
       "name": "Dinner with Stephanie Izard at Who Loves The Moon?",
       "date": "Dec 1 • 6:30pm",
@@ -4474,11 +4467,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-11-29T23:47:49.875Z",
+  "lastSuccess": "2026-11-30T00:07:55.997Z",
   "lastError": {
     "at": "2026-10-11T19:07:20.344Z",
     "message": "locator.waitFor: Timeout 60000ms exceeded.\nCall log:\n  - waiting for locator('a[href^=\"/events/\"]').first() to be visible\n"
   },
-  "lastPrimarySuccess": "2026-11-29T23:47:49.875Z",
+  "lastPrimarySuccess": "2026-11-30T00:07:55.997Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
