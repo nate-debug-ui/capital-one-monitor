@@ -3575,18 +3575,18 @@
       "url": "https://entertainment.capitalone.com/events/7924075"
     },
     {
-      "id": "7622254",
-      "name": "2026 iHeartRadio Jingle Ball VIP Packages - L.A.",
-      "date": "Dec 4 • 7:30pm",
-      "location": "Intuit Dome • Inglewood, CA",
-      "url": "https://entertainment.capitalone.com/events/7622254"
-    },
-    {
       "id": "7930771",
       "name": "NCAA Womens Volleyball Tournament Eugene - Second Round",
       "date": "Dec 4 • 6:00pm",
       "location": "Matthew Knight Arena • Eugene, OR",
       "url": "https://entertainment.capitalone.com/events/7930771"
+    },
+    {
+      "id": "7622254",
+      "name": "2026 iHeartRadio Jingle Ball VIP Packages - L.A.",
+      "date": "Dec 4 • 7:30pm",
+      "location": "Intuit Dome • Inglewood, CA",
+      "url": "https://entertainment.capitalone.com/events/7622254"
     },
     {
       "id": "7926935",
@@ -4516,11 +4516,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-11-30T19:47:48.933Z",
+  "lastSuccess": "2026-11-30T20:07:40.153Z",
   "lastError": {
     "at": "2026-11-30T01:07:49.565Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-11-30T19:47:48.933Z",
+  "lastPrimarySuccess": "2026-11-30T20:07:40.153Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
