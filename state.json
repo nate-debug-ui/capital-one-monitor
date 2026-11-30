@@ -3477,7 +3477,7 @@
     "7930771": {
       "id": "7930771",
       "name": "NCAA Womens Volleyball Tournament Eugene - Second Round (Date TBD) (If Necessary)",
-      "date": "Dec 5 • 11:59pm",
+      "date": "Dec 4 • 11:59pm",
       "location": "Matthew Knight Arena • Eugene, OR",
       "url": "https://entertainment.capitalone.com/events/7930771"
     },
@@ -3589,6 +3589,13 @@
       "url": "https://entertainment.capitalone.com/events/7622254"
     },
     {
+      "id": "7930771",
+      "name": "NCAA Womens Volleyball Tournament Eugene - Second Round (Date TBD) (If Necessary)",
+      "date": "Dec 4 • 11:59pm",
+      "location": "Matthew Knight Arena • Eugene, OR",
+      "url": "https://entertainment.capitalone.com/events/7930771"
+    },
+    {
       "id": "7926935",
       "name": "NCAA Division III Women's Soccer Final",
       "date": "Dec 5 • 12:00pm",
@@ -3622,13 +3629,6 @@
       "date": "Dec 5 • 11:59pm",
       "location": "Holloway Gymnasium • West Lafayette, IN",
       "url": "https://entertainment.capitalone.com/events/7934284"
-    },
-    {
-      "id": "7930771",
-      "name": "NCAA Womens Volleyball Tournament Eugene - Second Round (Date TBD) (If Necessary)",
-      "date": "Dec 5 • 11:59pm",
-      "location": "Matthew Knight Arena • Eugene, OR",
-      "url": "https://entertainment.capitalone.com/events/7930771"
     },
     {
       "id": "7430145",
@@ -4523,11 +4523,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-11-30T18:07:46.591Z",
+  "lastSuccess": "2026-11-30T18:27:57.680Z",
   "lastError": {
     "at": "2026-11-30T01:07:49.565Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-11-30T18:07:46.591Z",
+  "lastPrimarySuccess": "2026-11-30T18:27:57.680Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
