@@ -3466,6 +3466,20 @@
       "date": "Dec 5 • 12:00pm",
       "location": "Historic Crew Stadium • Columbus, OH",
       "url": "https://entertainment.capitalone.com/events/7926935"
+    },
+    "7930767": {
+      "id": "7930767",
+      "name": "NCAA Womens Volleyball Tournament Eugene - First Round (Date TBD) (If Necessary)",
+      "date": "Dec 3 • 11:59pm",
+      "location": "Matthew Knight Arena • Eugene, OR",
+      "url": "https://entertainment.capitalone.com/events/7930767"
+    },
+    "7930771": {
+      "id": "7930771",
+      "name": "NCAA Womens Volleyball Tournament Eugene - Second Round (Date TBD) (If Necessary)",
+      "date": "Dec 5 • 11:59pm",
+      "location": "Matthew Knight Arena • Eugene, OR",
+      "url": "https://entertainment.capitalone.com/events/7930771"
     }
   },
   "previous": [
@@ -3533,6 +3547,13 @@
       "url": "https://entertainment.capitalone.com/events/7804940"
     },
     {
+      "id": "7930767",
+      "name": "NCAA Womens Volleyball Tournament Eugene - First Round (Date TBD) (If Necessary)",
+      "date": "Dec 3 • 11:59pm",
+      "location": "Matthew Knight Arena • Eugene, OR",
+      "url": "https://entertainment.capitalone.com/events/7930767"
+    },
+    {
       "id": "7924075",
       "name": "NCAA Division III Mens Soccer Semifinals",
       "date": "Dec 4 • 3:00pm",
@@ -3573,6 +3594,13 @@
       "date": "Dec 5 • 8:00pm",
       "location": "Lucas Oil Stadium • Indianapolis, IN",
       "url": "https://entertainment.capitalone.com/events/7857676"
+    },
+    {
+      "id": "7930771",
+      "name": "NCAA Womens Volleyball Tournament Eugene - Second Round (Date TBD) (If Necessary)",
+      "date": "Dec 5 • 11:59pm",
+      "location": "Matthew Knight Arena • Eugene, OR",
+      "url": "https://entertainment.capitalone.com/events/7930771"
     },
     {
       "id": "7430145",
@@ -4464,10 +4492,33 @@
       "url": "https://entertainment.capitalone.com/events/6752227"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "event-7930767",
+      "title": "New Capital One Exclusive: NCAA Womens Volleyball Tournament Eugene - First Round (Date TBD) (If Necessary)",
+      "event": {
+        "id": "7930767",
+        "name": "NCAA Womens Volleyball Tournament Eugene - First Round (Date TBD) (If Necessary)",
+        "date": "Dec 3 • 11:59pm",
+        "location": "Matthew Knight Arena • Eugene, OR",
+        "url": "https://entertainment.capitalone.com/events/7930767"
+      }
+    },
+    {
+      "key": "event-7930771",
+      "title": "New Capital One Exclusive: NCAA Womens Volleyball Tournament Eugene - Second Round (Date TBD) (If Necessary)",
+      "event": {
+        "id": "7930771",
+        "name": "NCAA Womens Volleyball Tournament Eugene - Second Round (Date TBD) (If Necessary)",
+        "date": "Dec 5 • 11:59pm",
+        "location": "Matthew Knight Arena • Eugene, OR",
+        "url": "https://entertainment.capitalone.com/events/7930771"
+      }
+    }
+  ],
   "failures": 1,
   "failureEpisode": "2026-11-30T01:07:49.565Z",
-  "lastSuccess": "2026-11-30T00:47:44.737Z",
+  "lastSuccess": "2026-11-30T01:26:44.164Z",
   "lastError": {
     "at": "2026-11-30T01:07:49.565Z",
     "message": "Listings changed during pagination"
