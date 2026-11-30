@@ -3469,15 +3469,15 @@
     },
     "7930767": {
       "id": "7930767",
-      "name": "NCAA Womens Volleyball Tournament Eugene - First Round (Date TBD) (If Necessary)",
-      "date": "Dec 3 • 11:59pm",
+      "name": "NCAA Womens Volleyball Tournament Eugene - First Round",
+      "date": "Dec 3 • 4:00pm",
       "location": "Matthew Knight Arena • Eugene, OR",
       "url": "https://entertainment.capitalone.com/events/7930767"
     },
     "7930771": {
       "id": "7930771",
-      "name": "NCAA Womens Volleyball Tournament Eugene - Second Round (Date TBD) (If Necessary)",
-      "date": "Dec 4 • 11:59pm",
+      "name": "NCAA Womens Volleyball Tournament Eugene - Second Round",
+      "date": "Dec 4 • 6:00pm",
       "location": "Matthew Knight Arena • Eugene, OR",
       "url": "https://entertainment.capitalone.com/events/7930771"
     },
@@ -3533,6 +3533,13 @@
       "url": "https://entertainment.capitalone.com/events/7926933"
     },
     {
+      "id": "7930767",
+      "name": "NCAA Womens Volleyball Tournament Eugene - First Round",
+      "date": "Dec 3 • 4:00pm",
+      "location": "Matthew Knight Arena • Eugene, OR",
+      "url": "https://entertainment.capitalone.com/events/7930767"
+    },
+    {
       "id": "7416449",
       "name": "MICHELIN - An Exclusive Menu by Oriole & Providence",
       "date": "Dec 3 • 6:30pm",
@@ -3568,13 +3575,6 @@
       "url": "https://entertainment.capitalone.com/events/7934274"
     },
     {
-      "id": "7930767",
-      "name": "NCAA Womens Volleyball Tournament Eugene - First Round (Date TBD) (If Necessary)",
-      "date": "Dec 3 • 11:59pm",
-      "location": "Matthew Knight Arena • Eugene, OR",
-      "url": "https://entertainment.capitalone.com/events/7930767"
-    },
-    {
       "id": "7924075",
       "name": "NCAA Division III Mens Soccer Semifinals",
       "date": "Dec 4 • 3:00pm",
@@ -3582,18 +3582,18 @@
       "url": "https://entertainment.capitalone.com/events/7924075"
     },
     {
+      "id": "7930771",
+      "name": "NCAA Womens Volleyball Tournament Eugene - Second Round",
+      "date": "Dec 4 • 6:00pm",
+      "location": "Matthew Knight Arena • Eugene, OR",
+      "url": "https://entertainment.capitalone.com/events/7930771"
+    },
+    {
       "id": "7622254",
       "name": "2026 iHeartRadio Jingle Ball VIP Packages - L.A.",
       "date": "Dec 4 • 7:30pm",
       "location": "Intuit Dome • Inglewood, CA",
       "url": "https://entertainment.capitalone.com/events/7622254"
-    },
-    {
-      "id": "7930771",
-      "name": "NCAA Womens Volleyball Tournament Eugene - Second Round (Date TBD) (If Necessary)",
-      "date": "Dec 4 • 11:59pm",
-      "location": "Matthew Knight Arena • Eugene, OR",
-      "url": "https://entertainment.capitalone.com/events/7930771"
     },
     {
       "id": "7926935",
@@ -4523,11 +4523,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-11-30T18:27:57.680Z",
+  "lastSuccess": "2026-11-30T18:47:49.325Z",
   "lastError": {
     "at": "2026-11-30T01:07:49.565Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-11-30T18:27:57.680Z",
+  "lastPrimarySuccess": "2026-11-30T18:47:49.325Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
