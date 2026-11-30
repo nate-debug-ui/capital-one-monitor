@@ -3575,6 +3575,13 @@
       "url": "https://entertainment.capitalone.com/events/7924075"
     },
     {
+      "id": "7934274",
+      "name": "NCAA Womens Volleyball Tournament West Lafayette - First Round",
+      "date": "Dec 4 • 4:30pm",
+      "location": "Holloway Gymnasium • West Lafayette, IN",
+      "url": "https://entertainment.capitalone.com/events/7934274"
+    },
+    {
       "id": "7930771",
       "name": "NCAA Womens Volleyball Tournament Eugene - Second Round",
       "date": "Dec 4 • 6:00pm",
@@ -4516,11 +4523,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-11-30T20:27:43.505Z",
+  "lastSuccess": "2026-11-30T20:47:53.615Z",
   "lastError": {
     "at": "2026-11-30T01:07:49.565Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-11-30T20:27:43.505Z",
+  "lastPrimarySuccess": "2026-11-30T20:47:53.615Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
