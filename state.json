@@ -3498,27 +3498,6 @@
   },
   "previous": [
     {
-      "id": "7804932",
-      "name": "Dinner with Stephanie Izard at Who Loves The Moon?",
-      "date": "Dec 1 • 6:30pm",
-      "location": "434 Lincoln Rd • Miami Beach, FL",
-      "url": "https://entertainment.capitalone.com/events/7804932"
-    },
-    {
-      "id": "7538331",
-      "name": "The Nutcracker Rehearsal and Exclusive Dinner",
-      "date": "Dec 1 • 6:30pm",
-      "location": "David H. Koch Theater • New York, NY",
-      "url": "https://entertainment.capitalone.com/events/7538331"
-    },
-    {
-      "id": "7538237",
-      "name": "Zamboni Ride at Vancouver Canucks vs. Washington Capitals",
-      "date": "Dec 1 • 7:00pm",
-      "location": "Capital One Arena • Washington, DC",
-      "url": "https://entertainment.capitalone.com/events/7538237"
-    },
-    {
       "id": "7430025",
       "name": "Gracie Abrams: The Look at My Life Tour (DEN N1) (Cardholder Exclusives)",
       "date": "Dec 2 • 8:00pm",
@@ -4523,11 +4502,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-01T23:47:43.156Z",
+  "lastSuccess": "2026-12-02T00:07:54.937Z",
   "lastError": {
     "at": "2026-11-30T01:07:49.565Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-01T23:47:43.156Z",
+  "lastPrimarySuccess": "2026-12-02T00:07:54.937Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
