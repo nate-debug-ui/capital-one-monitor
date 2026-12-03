@@ -3498,13 +3498,6 @@
   },
   "previous": [
     {
-      "id": "7926933",
-      "name": "NCAA Division III Women's Soccer Semifinals",
-      "date": "Dec 3 • 3:00pm",
-      "location": "Historic Crew Stadium • Columbus, OH",
-      "url": "https://entertainment.capitalone.com/events/7926933"
-    },
-    {
       "id": "7930767",
       "name": "NCAA Womens Volleyball Tournament Eugene - First Round",
       "date": "Dec 3 • 4:00pm",
@@ -4493,13 +4486,13 @@
     }
   ],
   "pending": [],
-  "failures": 1,
-  "failureEpisode": "2026-12-03T22:07:33.153Z",
-  "lastSuccess": "2026-12-03T21:47:59.932Z",
+  "failures": 0,
+  "failureEpisode": null,
+  "lastSuccess": "2026-12-03T22:27:38.606Z",
   "lastError": {
     "at": "2026-12-03T22:07:33.153Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-03T21:47:59.932Z",
+  "lastPrimarySuccess": "2026-12-03T22:27:38.606Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
