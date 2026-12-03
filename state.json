@@ -4493,11 +4493,11 @@
     }
   ],
   "pending": [],
-  "failures": 0,
-  "failureEpisode": null,
+  "failures": 1,
+  "failureEpisode": "2026-12-03T22:07:33.153Z",
   "lastSuccess": "2026-12-03T21:47:59.932Z",
   "lastError": {
-    "at": "2026-11-30T01:07:49.565Z",
+    "at": "2026-12-03T22:07:33.153Z",
     "message": "Listings changed during pagination"
   },
   "lastPrimarySuccess": "2026-12-03T21:47:59.932Z",
