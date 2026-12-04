@@ -3988,13 +3988,6 @@
       "url": "https://entertainment.capitalone.com/events/7826994"
     },
     {
-      "id": "7719518",
-      "name": "iHeartRadio ALTer EGO Presented by Capital One",
-      "date": "Jan 16 • 7:00pm",
-      "location": "Kia Forum • Inglewood, CA",
-      "url": "https://entertainment.capitalone.com/events/7719518"
-    },
-    {
       "id": "7393814",
       "name": "Opening Night of DOLLY: A True Original Musical",
       "date": "Jan 19 • 4:00pm",
@@ -4451,13 +4444,13 @@
     }
   ],
   "pending": [],
-  "failures": 1,
-  "failureEpisode": "2026-12-04T01:07:54.261Z",
-  "lastSuccess": "2026-12-04T00:48:08.080Z",
+  "failures": 0,
+  "failureEpisode": null,
+  "lastSuccess": "2026-12-04T01:27:54.838Z",
   "lastError": {
     "at": "2026-12-04T01:07:54.261Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-04T00:48:08.080Z",
+  "lastPrimarySuccess": "2026-12-04T01:27:54.838Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
