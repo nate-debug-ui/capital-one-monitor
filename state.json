@@ -3498,41 +3498,6 @@
   },
   "previous": [
     {
-      "id": "7930767",
-      "name": "NCAA Womens Volleyball Tournament Eugene - First Round",
-      "date": "Dec 3 • 4:00pm",
-      "location": "Matthew Knight Arena • Eugene, OR",
-      "url": "https://entertainment.capitalone.com/events/7930767"
-    },
-    {
-      "id": "7416449",
-      "name": "MICHELIN - An Exclusive Menu by Oriole & Providence",
-      "date": "Dec 3 • 6:30pm",
-      "location": "Oriole • Chicago, IL",
-      "url": "https://entertainment.capitalone.com/events/7416449"
-    },
-    {
-      "id": "7416317",
-      "name": "Eater - A Family Feast with Ellizabetta La Strega",
-      "date": "Dec 3 • 6:30pm",
-      "location": "Ellizabetta La Strega • Washington, DC",
-      "url": "https://entertainment.capitalone.com/events/7416317"
-    },
-    {
-      "id": "7430027",
-      "name": "Gracie Abrams: The Look at My Life Tour (DEN N2) (Cardholder Exclusives)",
-      "date": "Dec 3 • 8:00pm",
-      "location": "Ball Arena • Denver, CO",
-      "url": "https://entertainment.capitalone.com/events/7430027"
-    },
-    {
-      "id": "7804940",
-      "name": "Capital One x BÉIS After-Hours",
-      "date": "Dec 3 • 11:30pm",
-      "location": "The Shelborne By Proper • Miami Beach, FL",
-      "url": "https://entertainment.capitalone.com/events/7804940"
-    },
-    {
       "id": "7924075",
       "name": "NCAA Division III Mens Soccer Semifinals",
       "date": "Dec 4 • 3:00pm",
@@ -4488,11 +4453,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-03T23:47:39.177Z",
+  "lastSuccess": "2026-12-04T00:07:39.656Z",
   "lastError": {
     "at": "2026-12-03T22:07:33.153Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-03T23:47:39.177Z",
+  "lastPrimarySuccess": "2026-12-04T00:07:39.656Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
