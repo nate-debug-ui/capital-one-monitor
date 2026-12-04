@@ -3491,7 +3491,7 @@
     "7934284": {
       "id": "7934284",
       "name": "NCAA Womens Volleyball Tournament West Lafayette - Second Round",
-      "date": "Dec 5 • 11:59pm",
+      "date": "Dec 5 • 6:00pm",
       "location": "Holloway Gymnasium • West Lafayette, IN",
       "url": "https://entertainment.capitalone.com/events/7934284"
     }
@@ -3540,6 +3540,13 @@
       "url": "https://entertainment.capitalone.com/events/7538335"
     },
     {
+      "id": "7934284",
+      "name": "NCAA Womens Volleyball Tournament West Lafayette - Second Round",
+      "date": "Dec 5 • 6:00pm",
+      "location": "Holloway Gymnasium • West Lafayette, IN",
+      "url": "https://entertainment.capitalone.com/events/7934284"
+    },
+    {
       "id": "7857678",
       "name": "Discover B1G Football Championship Game Tickets (Cardholder Exclusives)",
       "date": "Dec 5 • 8:00pm",
@@ -3552,13 +3559,6 @@
       "date": "Dec 5 • 8:00pm",
       "location": "Lucas Oil Stadium • Indianapolis, IN",
       "url": "https://entertainment.capitalone.com/events/7857676"
-    },
-    {
-      "id": "7934284",
-      "name": "NCAA Womens Volleyball Tournament West Lafayette - Second Round",
-      "date": "Dec 5 • 11:59pm",
-      "location": "Holloway Gymnasium • West Lafayette, IN",
-      "url": "https://entertainment.capitalone.com/events/7934284"
     },
     {
       "id": "7430145",
@@ -4446,11 +4446,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-04T18:07:53.438Z",
+  "lastSuccess": "2026-12-04T18:27:53.820Z",
   "lastError": {
     "at": "2026-12-04T01:07:54.261Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-04T18:07:53.438Z",
+  "lastPrimarySuccess": "2026-12-04T18:27:53.820Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
