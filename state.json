@@ -4418,11 +4418,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-05T03:47:40.081Z",
+  "lastSuccess": "2026-12-05T04:07:40.565Z",
   "lastError": {
     "at": "2026-12-04T01:07:54.261Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-05T03:47:40.081Z",
+  "lastPrimarySuccess": "2026-12-05T04:07:40.565Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
