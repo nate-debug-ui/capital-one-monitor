@@ -4416,11 +4416,11 @@
     }
   ],
   "pending": [],
-  "failures": 0,
-  "failureEpisode": null,
+  "failures": 1,
+  "failureEpisode": "2026-12-05T17:07:34.829Z",
   "lastSuccess": "2026-12-05T16:47:50.050Z",
   "lastError": {
-    "at": "2026-12-04T01:07:54.261Z",
+    "at": "2026-12-05T17:07:34.829Z",
     "message": "Listings changed during pagination"
   },
   "lastPrimarySuccess": "2026-12-05T16:47:50.050Z",
