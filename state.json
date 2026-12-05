@@ -3498,13 +3498,6 @@
   },
   "previous": [
     {
-      "id": "7926935",
-      "name": "NCAA Division III Women's Soccer Final",
-      "date": "Dec 5 • 12:00pm",
-      "location": "Historic Crew Stadium • Columbus, OH",
-      "url": "https://entertainment.capitalone.com/events/7926935"
-    },
-    {
       "id": "7538335",
       "name": "George Balanchine's The Nutcracker® and Brunch",
       "date": "Dec 5 • 12:00pm",
@@ -4416,13 +4409,13 @@
     }
   ],
   "pending": [],
-  "failures": 1,
-  "failureEpisode": "2026-12-05T17:07:34.829Z",
-  "lastSuccess": "2026-12-05T16:47:50.050Z",
+  "failures": 0,
+  "failureEpisode": null,
+  "lastSuccess": "2026-12-05T17:27:40.704Z",
   "lastError": {
     "at": "2026-12-05T17:07:34.829Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-05T16:47:50.050Z",
+  "lastPrimarySuccess": "2026-12-05T17:27:40.704Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
