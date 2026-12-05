@@ -3498,27 +3498,6 @@
   },
   "previous": [
     {
-      "id": "7934274",
-      "name": "NCAA Womens Volleyball Tournament West Lafayette - First Round",
-      "date": "Dec 4 • 4:30pm",
-      "location": "Holloway Gymnasium • West Lafayette, IN",
-      "url": "https://entertainment.capitalone.com/events/7934274"
-    },
-    {
-      "id": "7930771",
-      "name": "NCAA Womens Volleyball Tournament Eugene - Second Round",
-      "date": "Dec 4 • 6:00pm",
-      "location": "Matthew Knight Arena • Eugene, OR",
-      "url": "https://entertainment.capitalone.com/events/7930771"
-    },
-    {
-      "id": "7622254",
-      "name": "2026 iHeartRadio Jingle Ball VIP Packages - L.A.",
-      "date": "Dec 4 • 7:30pm",
-      "location": "Intuit Dome • Inglewood, CA",
-      "url": "https://entertainment.capitalone.com/events/7622254"
-    },
-    {
       "id": "7926935",
       "name": "NCAA Division III Women's Soccer Final",
       "date": "Dec 5 • 12:00pm",
@@ -4439,11 +4418,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-04T23:47:56.735Z",
+  "lastSuccess": "2026-12-05T00:07:51.857Z",
   "lastError": {
     "at": "2026-12-04T01:07:54.261Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-04T23:47:56.735Z",
+  "lastPrimarySuccess": "2026-12-05T00:07:51.857Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
