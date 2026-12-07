@@ -3820,13 +3820,6 @@
       "url": "https://entertainment.capitalone.com/events/7826988"
     },
     {
-      "id": "7826974",
-      "name": "Blue Jackets vs. Capitals - Cardholder Suite",
-      "date": "Dec 26 • 7:00pm",
-      "location": "Capital One Arena • Washington, DC",
-      "url": "https://entertainment.capitalone.com/events/7826974"
-    },
-    {
       "id": "7719547",
       "name": "Discover NHL Winter Classic Premium Seating",
       "date": "Dec 31 • 4:00pm",
@@ -4376,11 +4369,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-07T17:27:40.937Z",
+  "lastSuccess": "2026-12-07T17:47:53.334Z",
   "lastError": {
     "at": "2026-12-05T17:07:34.829Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-07T17:27:40.937Z",
+  "lastPrimarySuccess": "2026-12-07T17:47:53.334Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
