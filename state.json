@@ -3498,34 +3498,6 @@
   },
   "previous": [
     {
-      "id": "7082400",
-      "name": "Palos Verdes Golf Academy with Sir Nick Faldo",
-      "date": "Dec 7 • 9:00am",
-      "location": "Palos Verdes Golf Club • Palos Verdes Estates, CA",
-      "url": "https://entertainment.capitalone.com/events/7082400"
-    },
-    {
-      "id": "7622238",
-      "name": "2026 iHeartRadio Jingle Ball Tickets - Chicago",
-      "date": "Dec 7 • 7:00pm",
-      "location": "Allstate Arena • Rosemont, IL",
-      "url": "https://entertainment.capitalone.com/events/7622238"
-    },
-    {
-      "id": "7622236",
-      "name": "2026 iHeartRadio Jingle Ball VIP Packages - Chicago",
-      "date": "Dec 7 • 7:00pm",
-      "location": "Allstate Arena • Rosemont, IL",
-      "url": "https://entertainment.capitalone.com/events/7622236"
-    },
-    {
-      "id": "7430149",
-      "name": "Gracie Abrams: The Look at My Life Tour (OAK N2) (Cardholder Exclusives)",
-      "date": "Dec 7 • 8:00pm",
-      "location": "Oakland Arena • Oakland, CA",
-      "url": "https://entertainment.capitalone.com/events/7430149"
-    },
-    {
       "id": "7622256",
       "name": "2026 iHeartRadio Jingle Ball Tickets - Detroit",
       "date": "Dec 8 • 7:30pm",
@@ -4348,11 +4320,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-07T23:47:43.412Z",
+  "lastSuccess": "2026-12-08T00:07:54.410Z",
   "lastError": {
     "at": "2026-12-05T17:07:34.829Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-07T23:47:43.412Z",
+  "lastPrimarySuccess": "2026-12-08T00:07:54.410Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
