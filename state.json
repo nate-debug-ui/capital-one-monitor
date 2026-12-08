@@ -4331,19 +4331,7 @@
       "url": "https://entertainment.capitalone.com/events/6752227"
     }
   ],
-  "pending": [
-    {
-      "key": "event-7933598",
-      "title": "New Capital One Exclusive: NCAA Division II Mens Basketball Championship - Semifinals",
-      "event": {
-        "id": "7933598",
-        "name": "NCAA Division II Mens Basketball Championship - Semifinals",
-        "date": "Mar 25 • 6:00pm",
-        "location": "Allen County War Memorial Coliseum • Fort Wayne, IN",
-        "url": "https://entertainment.capitalone.com/events/7933598"
-      }
-    }
-  ],
+  "pending": [],
   "failures": 0,
   "failureEpisode": null,
   "lastSuccess": "2026-12-08T04:47:39.536Z",
