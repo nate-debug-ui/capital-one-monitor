@@ -432,21 +432,21 @@
     "7289997": {
       "id": "7289997",
       "name": "NCAA Mens Hockey Tournament Loveland Regional - All Session (Date TBD)",
-      "date": "Mar 25 • 10:59am",
+      "date": "Mar 27 • 1:29pm",
       "location": "Blue FCU Arena at The Ranch Events Complex • Loveland, CO",
       "url": "https://entertainment.capitalone.com/events/7289997"
     },
     "7289999": {
       "id": "7289999",
       "name": "NCAA Mens Hockey Tournament Loveland Regional - Session 1 (Date TBD)",
-      "date": "Mar 25 • 11:59pm",
+      "date": "Mar 27 • 2:30pm",
       "location": "Blue FCU Arena at The Ranch Events Complex • Loveland, CO",
       "url": "https://entertainment.capitalone.com/events/7289999"
     },
     "7290009": {
       "id": "7290009",
       "name": "NCAA Mens Hockey Tournament Loveland Regional - Session 2 (Date TBD)",
-      "date": "Mar 27 • 11:59pm",
+      "date": "Mar 27 • 6:00pm",
       "location": "Blue FCU Arena at The Ranch Events Complex • Loveland, CO",
       "url": "https://entertainment.capitalone.com/events/7290009"
     },
@@ -4205,13 +4205,6 @@
       "url": "https://entertainment.capitalone.com/events/7538245"
     },
     {
-      "id": "7289997",
-      "name": "NCAA Mens Hockey Tournament Loveland Regional - All Session (Date TBD)",
-      "date": "Mar 25 • 10:59am",
-      "location": "Blue FCU Arena at The Ranch Events Complex • Loveland, CO",
-      "url": "https://entertainment.capitalone.com/events/7289997"
-    },
-    {
       "id": "7289749",
       "name": "NCAA Mens Hockey Tournament Fargo Regional - All Sessions (Date TBD)",
       "date": "Mar 25 • 10:59am",
@@ -4226,13 +4219,6 @@
       "url": "https://entertainment.capitalone.com/events/7933598"
     },
     {
-      "id": "7289999",
-      "name": "NCAA Mens Hockey Tournament Loveland Regional - Session 1 (Date TBD)",
-      "date": "Mar 25 • 11:59pm",
-      "location": "Blue FCU Arena at The Ranch Events Complex • Loveland, CO",
-      "url": "https://entertainment.capitalone.com/events/7289999"
-    },
-    {
       "id": "7289753",
       "name": "NCAA Mens Hockey Tournament Fargo Regional - Session 1 (Date TBD)",
       "date": "Mar 25 • 11:59pm",
@@ -4240,9 +4226,23 @@
       "url": "https://entertainment.capitalone.com/events/7289753"
     },
     {
+      "id": "7289997",
+      "name": "NCAA Mens Hockey Tournament Loveland Regional - All Session (Date TBD)",
+      "date": "Mar 27 • 1:29pm",
+      "location": "Blue FCU Arena at The Ranch Events Complex • Loveland, CO",
+      "url": "https://entertainment.capitalone.com/events/7289997"
+    },
+    {
+      "id": "7289999",
+      "name": "NCAA Mens Hockey Tournament Loveland Regional - Session 1 (Date TBD)",
+      "date": "Mar 27 • 2:30pm",
+      "location": "Blue FCU Arena at The Ranch Events Complex • Loveland, CO",
+      "url": "https://entertainment.capitalone.com/events/7289999"
+    },
+    {
       "id": "7290009",
       "name": "NCAA Mens Hockey Tournament Loveland Regional - Session 2 (Date TBD)",
-      "date": "Mar 27 • 11:59pm",
+      "date": "Mar 27 • 6:00pm",
       "location": "Blue FCU Arena at The Ranch Events Complex • Loveland, CO",
       "url": "https://entertainment.capitalone.com/events/7290009"
     },
@@ -4341,11 +4341,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-08T20:07:47.578Z",
+  "lastSuccess": "2026-12-08T20:27:56.964Z",
   "lastError": {
     "at": "2026-12-08T17:27:46.705Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-08T20:07:47.578Z",
+  "lastPrimarySuccess": "2026-12-08T20:27:56.964Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
