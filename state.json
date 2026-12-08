@@ -173,7 +173,7 @@
     "7082400": {
       "id": "7082400",
       "name": "Palos Verdes Golf Academy with Sir Nick Faldo",
-      "date": "Dec 7 • 9:00am",
+      "date": "Dec 9 • 9:00am",
       "location": "Palos Verdes Golf Club • Palos Verdes Estates, CA",
       "url": "https://entertainment.capitalone.com/events/7082400"
     },
@@ -3512,6 +3512,13 @@
       "url": "https://entertainment.capitalone.com/events/7622256"
     },
     {
+      "id": "7082400",
+      "name": "Palos Verdes Golf Academy with Sir Nick Faldo",
+      "date": "Dec 9 • 9:00am",
+      "location": "Palos Verdes Golf Club • Palos Verdes Estates, CA",
+      "url": "https://entertainment.capitalone.com/events/7082400"
+    },
+    {
       "id": "7719539",
       "name": "Tonight Show with Jimmy Fallon",
       "date": "Dec 9 • 5:00pm",
@@ -4332,13 +4339,13 @@
     }
   ],
   "pending": [],
-  "failures": 1,
-  "failureEpisode": "2026-12-08T17:27:46.705Z",
-  "lastSuccess": "2026-12-08T17:07:38.467Z",
+  "failures": 0,
+  "failureEpisode": null,
+  "lastSuccess": "2026-12-08T17:47:47.362Z",
   "lastError": {
     "at": "2026-12-08T17:27:46.705Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-08T17:07:38.467Z",
+  "lastPrimarySuccess": "2026-12-08T17:47:47.362Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
