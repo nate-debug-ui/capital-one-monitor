@@ -1376,6 +1376,13 @@
     },
     "456": {
       "done": true
+    },
+    "457": {
+      "parts": [
+        "New Capital One Exclusive: MICHELIN - An Evening with Gabriel Kreuther & Dominique Crenn\n\nMICHELIN - An Evening with Gabriel Kreuther & Dominique Crenn\n\nDate: Jan 13 • 6:30pm\n\nLocation: Gabriel Kreuther • New York, NY\n\nEvent details\nhttps://entertainment.capitalone.com/events/7968886\n\nhttps://github.com/nate-debug-ui/capital-one-monitor/issues/457"
+      ],
+      "next": 0,
+      "done": false
     }
   }
 }
