@@ -1451,6 +1451,13 @@
     },
     "481": {
       "done": true
+    },
+    "482": {
+      "parts": [
+        "New Capital One Exclusive: Eater - A Night of Wood-Fired Pizza with Bizzeria\n\nEater - A Night of Wood-Fired Pizza with Bizzeria\n\nDate: Mar 25 • 6:30pm\n\nLocation: Bizzeria • Washington, DC\n\nEvent details\nhttps://entertainment.capitalone.com/events/7968952\n\nhttps://github.com/nate-debug-ui/capital-one-monitor/issues/482"
+      ],
+      "next": 0,
+      "done": false
     }
   }
 }
