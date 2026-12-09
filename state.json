@@ -4795,17 +4795,6 @@
   ],
   "pending": [
     {
-      "key": "event-7999630",
-      "title": "New Capital One Exclusive: An Evening with Jose Andres and Albert Adria",
-      "event": {
-        "id": "7999630",
-        "name": "An Evening with Jose Andres and Albert Adria",
-        "date": "Feb 27 • 6:30pm",
-        "location": "Bazaar Meat by Jose Andres • Miami Beach, FL",
-        "url": "https://entertainment.capitalone.com/events/7999630"
-      }
-    },
-    {
       "key": "event-7968896",
       "title": "New Capital One Exclusive: MICHELIN - Tequila & Tasting Menu with Californios and Topolobampo",
       "event": {
