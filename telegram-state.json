@@ -1424,6 +1424,13 @@
     },
     "472": {
       "done": true
+    },
+    "473": {
+      "parts": [
+        "New Capital One Exclusive: Chef Brian Lockwood's Culinary Journey at Gingie\n\nChef Brian Lockwood's Culinary Journey at Gingie\n\nDate: Feb 25 • 6:00pm\n\nLocation: Gingie • Chicago, IL\n\nEvent details\nhttps://entertainment.capitalone.com/events/7968824\n\nhttps://github.com/nate-debug-ui/capital-one-monitor/issues/473"
+      ],
+      "next": 0,
+      "done": false
     }
   }
 }
