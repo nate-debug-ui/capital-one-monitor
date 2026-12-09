@@ -4877,19 +4877,7 @@
       "url": "https://entertainment.capitalone.com/events/6752227"
     }
   ],
-  "pending": [
-    {
-      "key": "event-7983694",
-      "title": "New Capital One Exclusive: Sugar Bowl CFP Semifinals (Capital One Cardholder Exclusives)",
-      "event": {
-        "id": "7983694",
-        "name": "Sugar Bowl CFP Semifinals (Capital One Cardholder Exclusives)",
-        "date": "Jan 15 • 6:30pm",
-        "location": "Caesars Superdome • New Orleans, LA",
-        "url": "https://entertainment.capitalone.com/events/7983694"
-      }
-    }
-  ],
+  "pending": [],
   "failures": 0,
   "failureEpisode": null,
   "lastSuccess": "2026-12-09T22:47:48.307Z",
