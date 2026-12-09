@@ -3481,6 +3481,13 @@
       "location": "Matthew Knight Arena • Eugene, OR",
       "url": "https://entertainment.capitalone.com/events/7930771"
     },
+    "7933596": {
+      "id": "7933596",
+      "name": "NCAA Division II Mens Basketball Championship - Tuesday Evening Session",
+      "date": "Mar 23 • 6:00pm",
+      "location": "Allen County War Memorial Coliseum • Fort Wayne, IN",
+      "url": "https://entertainment.capitalone.com/events/7933596"
+    },
     "7933598": {
       "id": "7933598",
       "name": "NCAA Division II Mens Basketball Championship - Semifinals",
@@ -4191,6 +4198,13 @@
       "url": "https://entertainment.capitalone.com/events/7430041"
     },
     {
+      "id": "7933596",
+      "name": "NCAA Division II Mens Basketball Championship - Tuesday Evening Session",
+      "date": "Mar 23 • 6:00pm",
+      "location": "Allen County War Memorial Coliseum • Fort Wayne, IN",
+      "url": "https://entertainment.capitalone.com/events/7933596"
+    },
+    {
       "id": "7538245",
       "name": "Zamboni Ride at Detroit Red Wings vs. Washington Capitals",
       "date": "Mar 23 • 7:00pm",
@@ -4331,14 +4345,26 @@
       "url": "https://entertainment.capitalone.com/events/6752227"
     }
   ],
-  "pending": [],
-  "failures": 1,
-  "failureEpisode": "2026-12-09T15:47:45.757Z",
-  "lastSuccess": "2026-12-09T15:27:52.248Z",
+  "pending": [
+    {
+      "key": "event-7933596",
+      "title": "New Capital One Exclusive: NCAA Division II Mens Basketball Championship - Tuesday Evening Session",
+      "event": {
+        "id": "7933596",
+        "name": "NCAA Division II Mens Basketball Championship - Tuesday Evening Session",
+        "date": "Mar 23 • 6:00pm",
+        "location": "Allen County War Memorial Coliseum • Fort Wayne, IN",
+        "url": "https://entertainment.capitalone.com/events/7933596"
+      }
+    }
+  ],
+  "failures": 0,
+  "failureEpisode": null,
+  "lastSuccess": "2026-12-09T16:07:49.970Z",
   "lastError": {
     "at": "2026-12-09T15:47:45.757Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-09T15:27:52.248Z",
+  "lastPrimarySuccess": "2026-12-09T16:07:49.970Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
