@@ -4835,19 +4835,7 @@
       "url": "https://entertainment.capitalone.com/events/6752227"
     }
   ],
-  "pending": [
-    {
-      "key": "event-7983678",
-      "title": "New Capital One Exclusive: Fiesta Bowl CFP Quarterfinals (Capital One Cardholder Exclusives)",
-      "event": {
-        "id": "7983678",
-        "name": "Fiesta Bowl CFP Quarterfinals (Capital One Cardholder Exclusives)",
-        "date": "Dec 30 • 7:30pm",
-        "location": "State Farm Stadium • Glendale, AZ",
-        "url": "https://entertainment.capitalone.com/events/7983678"
-      }
-    }
-  ],
+  "pending": [],
   "failures": 0,
   "failureEpisode": null,
   "lastSuccess": "2026-12-09T21:28:09.969Z",
