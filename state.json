@@ -4793,19 +4793,7 @@
       "url": "https://entertainment.capitalone.com/events/6752227"
     }
   ],
-  "pending": [
-    {
-      "key": "event-7983732",
-      "title": "New Capital One Exclusive: TPC Sawgrass Golf Academy with PGA TOUR Professional (Capital One Cardholder Exclusives)",
-      "event": {
-        "id": "7983732",
-        "name": "TPC Sawgrass Golf Academy with PGA TOUR Professional (Capital One Cardholder Exclusives)",
-        "date": "May 28 • 9:00am",
-        "location": "TPC at Sawgrass • Ponte Vedra Beach, FL",
-        "url": "https://entertainment.capitalone.com/events/7983732"
-      }
-    }
-  ],
+  "pending": [],
   "failures": 0,
   "failureEpisode": null,
   "lastSuccess": "2026-12-09T20:28:03.755Z",
