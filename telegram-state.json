@@ -1466,6 +1466,13 @@
     },
     "486": {
       "done": true
+    },
+    "487": {
+      "parts": [
+        "New Capital One Exclusive: TPC Sawgrass Golf Academy with PGA TOUR Professional (Capital One Cardholder Exclusives)\n\nTPC Sawgrass Golf Academy with PGA TOUR Professional (Capital One Cardholder Exclusives)\n\nDate: May 28 • 9:00am\n\nLocation: TPC at Sawgrass • Ponte Vedra Beach, FL\n\nEvent details\nhttps://entertainment.capitalone.com/events/7983732\n\nhttps://github.com/nate-debug-ui/capital-one-monitor/issues/487"
+      ],
+      "next": 0,
+      "done": false
     }
   }
 }
