@@ -1734,7 +1734,7 @@
     "7350117": {
       "id": "7350117",
       "name": "Missouri Tigers at Indiana Hoosiers Mens Basketball",
-      "date": "Dec 18 • 6:00pm",
+      "date": "Dec 18 • 5:30pm",
       "location": "Simon Skjodt Assembly Hall • Bloomington, IN",
       "url": "https://entertainment.capitalone.com/events/7350117"
     },
@@ -3724,7 +3724,7 @@
     {
       "id": "7350117",
       "name": "Missouri Tigers at Indiana Hoosiers Mens Basketball",
-      "date": "Dec 18 • 6:00pm",
+      "date": "Dec 18 • 5:30pm",
       "location": "Simon Skjodt Assembly Hall • Bloomington, IN",
       "url": "https://entertainment.capitalone.com/events/7350117"
     },
@@ -4348,11 +4348,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-09T16:47:54.027Z",
+  "lastSuccess": "2026-12-09T17:07:35.396Z",
   "lastError": {
     "at": "2026-12-09T15:47:45.757Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-09T16:47:54.027Z",
+  "lastPrimarySuccess": "2026-12-09T17:07:35.396Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
