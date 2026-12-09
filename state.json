@@ -3572,6 +3572,13 @@
       "location": "Bizzeria • Washington, DC",
       "url": "https://entertainment.capitalone.com/events/7968952"
     },
+    "7983678": {
+      "id": "7983678",
+      "name": "Fiesta Bowl CFP Quarterfinals (Capital One Cardholder Exclusives)",
+      "date": "Dec 30 • 7:30pm",
+      "location": "State Farm Stadium • Glendale, AZ",
+      "url": "https://entertainment.capitalone.com/events/7983678"
+    },
     "7983684": {
       "id": "7983684",
       "name": "Cotton Bowl CFP Quarterfinals (Capital One Cardholder Exclusives)",
@@ -4028,6 +4035,13 @@
       "date": "Dec 26 • 1:00pm",
       "location": "Capital One Arena • Washington, DC",
       "url": "https://entertainment.capitalone.com/events/7826988"
+    },
+    {
+      "id": "7983678",
+      "name": "Fiesta Bowl CFP Quarterfinals (Capital One Cardholder Exclusives)",
+      "date": "Dec 30 • 7:30pm",
+      "location": "State Farm Stadium • Glendale, AZ",
+      "url": "https://entertainment.capitalone.com/events/7983678"
     },
     {
       "id": "7719547",
@@ -4821,14 +4835,26 @@
       "url": "https://entertainment.capitalone.com/events/6752227"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "event-7983678",
+      "title": "New Capital One Exclusive: Fiesta Bowl CFP Quarterfinals (Capital One Cardholder Exclusives)",
+      "event": {
+        "id": "7983678",
+        "name": "Fiesta Bowl CFP Quarterfinals (Capital One Cardholder Exclusives)",
+        "date": "Dec 30 • 7:30pm",
+        "location": "State Farm Stadium • Glendale, AZ",
+        "url": "https://entertainment.capitalone.com/events/7983678"
+      }
+    }
+  ],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-09T21:07:43.643Z",
+  "lastSuccess": "2026-12-09T21:28:09.969Z",
   "lastError": {
     "at": "2026-12-09T20:47:45.674Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-09T21:07:43.643Z",
+  "lastPrimarySuccess": "2026-12-09T21:28:09.969Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
