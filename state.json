@@ -4863,19 +4863,7 @@
       "url": "https://entertainment.capitalone.com/events/6752227"
     }
   ],
-  "pending": [
-    {
-      "key": "event-7983682",
-      "title": "New Capital One Exclusive: Peach Bowl CFP Quarterfinals (Capital One Cardholder Exclusives)",
-      "event": {
-        "id": "7983682",
-        "name": "Peach Bowl CFP Quarterfinals (Capital One Cardholder Exclusives)",
-        "date": "Jan 1 • 11:59pm",
-        "location": "Mercedes-Benz Stadium • Atlanta, GA",
-        "url": "https://entertainment.capitalone.com/events/7983682"
-      }
-    }
-  ],
+  "pending": [],
   "failures": 0,
   "failureEpisode": null,
   "lastSuccess": "2026-12-09T21:47:54.904Z",
