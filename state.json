@@ -4821,19 +4821,7 @@
       "url": "https://entertainment.capitalone.com/events/6752227"
     }
   ],
-  "pending": [
-    {
-      "key": "event-7983734",
-      "title": "New Capital One Exclusive: PADDINGTON The Musical: Reserved Seating (Capital One Cardholder Exclusives)",
-      "event": {
-        "id": "7983734",
-        "name": "PADDINGTON The Musical: Reserved Seating (Capital One Cardholder Exclusives)",
-        "date": "Jul 3 • 7:00pm",
-        "location": "Al Hirschfeld Theatre • New York, NY",
-        "url": "https://entertainment.capitalone.com/events/7983734"
-      }
-    }
-  ],
+  "pending": [],
   "failures": 0,
   "failureEpisode": null,
   "lastSuccess": "2026-12-09T21:07:43.643Z",
