@@ -1391,6 +1391,13 @@
     },
     "461": {
       "done": true
+    },
+    "462": {
+      "parts": [
+        "New Capital One Exclusive: CFP Championship VIP Experience (Capital One Cardholder Exclusives)\n\nCFP Championship VIP Experience (Capital One Cardholder Exclusives)\n\nDate: Jan 25 • 4:30pm\n\nLocation: Allegiant Stadium • Las Vegas, NV\n\nEvent details\nhttps://entertainment.capitalone.com/events/7983740\n\nhttps://github.com/nate-debug-ui/capital-one-monitor/issues/462"
+      ],
+      "next": 0,
+      "done": false
     }
   }
 }
