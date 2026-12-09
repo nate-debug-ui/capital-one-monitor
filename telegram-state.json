@@ -1454,6 +1454,13 @@
     },
     "482": {
       "done": true
+    },
+    "483": {
+      "parts": [
+        "New Capital One Exclusive: Modern Mexican: A Dinner hosted by Laura & Sayat Ozyilmaz, Roberto Alcocer, and Johnny Curiel (Capital One Cardholder Exclusives)\n\nModern Mexican: A Dinner hosted by Laura & Sayat Ozyilmaz, Roberto Alcocer, and Johnny Curiel (Capital One Cardholder Exclusives)\n\nDate: Apr 2 • 6:30pm\n\nLocation: The Lodge at Pebble Beach • Pebble Beach, CA\n\nEvent details\nhttps://entertainment.capitalone.com/events/7983724\n\nhttps://github.com/nate-debug-ui/capital-one-monitor/issues/483"
+      ],
+      "next": 0,
+      "done": false
     }
   }
 }
