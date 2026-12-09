@@ -1375,11 +1375,7 @@
       "done": true
     },
     "456": {
-      "parts": [
-        "New Capital One Exclusive: Exclusive Dinner with Dan Marino - Miami Beach (Capital One Cardholder Exclusives)\n\nExclusive Dinner with Dan Marino - Miami Beach (Capital One Cardholder Exclusives)\n\nDate: Jan 12 • 6:00pm\n\nLocation: Capital One Cafe - Miami Beach • Miami Beach, FL\n\nEvent details\nhttps://entertainment.capitalone.com/events/7983686\n\nhttps://github.com/nate-debug-ui/capital-one-monitor/issues/456"
-      ],
-      "next": 1,
-      "done": false
+      "done": true
     }
   }
 }
