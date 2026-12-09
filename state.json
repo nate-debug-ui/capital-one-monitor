@@ -3628,6 +3628,13 @@
       "location": "Hard Rock Stadium • Miami Gardens, FL",
       "url": "https://entertainment.capitalone.com/events/7983692"
     },
+    "7983694": {
+      "id": "7983694",
+      "name": "Sugar Bowl CFP Semifinals (Capital One Cardholder Exclusives)",
+      "date": "Jan 15 • 6:30pm",
+      "location": "Caesars Superdome • New Orleans, LA",
+      "url": "https://entertainment.capitalone.com/events/7983694"
+    },
     "7983696": {
       "id": "7983696",
       "name": "Tonight Show with Jimmy Fallon (Capital One Cardholder Exclusives)",
@@ -4182,6 +4189,13 @@
       "date": "Jan 14 • 7:30pm",
       "location": "Hard Rock Stadium • Miami Gardens, FL",
       "url": "https://entertainment.capitalone.com/events/7983688"
+    },
+    {
+      "id": "7983694",
+      "name": "Sugar Bowl CFP Semifinals (Capital One Cardholder Exclusives)",
+      "date": "Jan 15 • 6:30pm",
+      "location": "Caesars Superdome • New Orleans, LA",
+      "url": "https://entertainment.capitalone.com/events/7983694"
     },
     {
       "id": "7901944",
@@ -4863,14 +4877,26 @@
       "url": "https://entertainment.capitalone.com/events/6752227"
     }
   ],
-  "pending": [],
-  "failures": 1,
-  "failureEpisode": "2026-12-09T22:27:53.917Z",
-  "lastSuccess": "2026-12-09T22:08:06.415Z",
+  "pending": [
+    {
+      "key": "event-7983694",
+      "title": "New Capital One Exclusive: Sugar Bowl CFP Semifinals (Capital One Cardholder Exclusives)",
+      "event": {
+        "id": "7983694",
+        "name": "Sugar Bowl CFP Semifinals (Capital One Cardholder Exclusives)",
+        "date": "Jan 15 • 6:30pm",
+        "location": "Caesars Superdome • New Orleans, LA",
+        "url": "https://entertainment.capitalone.com/events/7983694"
+      }
+    }
+  ],
+  "failures": 0,
+  "failureEpisode": null,
+  "lastSuccess": "2026-12-09T22:47:48.307Z",
   "lastError": {
     "at": "2026-12-09T22:27:53.917Z",
     "message": "Incomplete listings page count"
   },
-  "lastPrimarySuccess": "2026-12-09T22:08:06.415Z",
+  "lastPrimarySuccess": "2026-12-09T22:47:48.307Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
