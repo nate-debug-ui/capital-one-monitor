@@ -4334,11 +4334,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-09T10:27:46.712Z",
+  "lastSuccess": "2026-12-09T10:47:47.407Z",
   "lastError": {
     "at": "2026-12-08T17:27:46.705Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-09T10:27:46.712Z",
+  "lastPrimarySuccess": "2026-12-09T10:47:47.407Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
