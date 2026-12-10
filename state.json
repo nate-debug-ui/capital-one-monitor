@@ -4142,13 +4142,6 @@
       "url": "https://entertainment.capitalone.com/events/7983688"
     },
     {
-      "id": "7983694",
-      "name": "Sugar Bowl CFP Semifinals (Capital One Cardholder Exclusives)",
-      "date": "Jan 15 • 6:30pm",
-      "location": "Caesars Superdome • New Orleans, LA",
-      "url": "https://entertainment.capitalone.com/events/7983694"
-    },
-    {
       "id": "7901944",
       "name": "Outstanding in the Field - Jupiter Creamery",
       "date": "Jan 16 • 2:00pm",
@@ -4831,11 +4824,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-10T21:07:53.452Z",
+  "lastSuccess": "2026-12-10T21:27:57.443Z",
   "lastError": {
     "at": "2026-12-09T22:27:53.917Z",
     "message": "Incomplete listings page count"
   },
-  "lastPrimarySuccess": "2026-12-10T21:07:53.452Z",
+  "lastPrimarySuccess": "2026-12-10T21:27:57.443Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
