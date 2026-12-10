@@ -3350,21 +3350,21 @@
     },
     "7827058": {
       "id": "7827058",
-      "name": "PADDINGTON The Musical: Reserved Seating",
+      "name": "PADDINGTON The Musical: Reserved Seating (Capital One Cardholder Exclusives)",
       "date": "Apr 3 • 1:00pm",
       "location": "Al Hirschfeld Theatre • New York, NY",
       "url": "https://entertainment.capitalone.com/events/7827058"
     },
     "7827072": {
       "id": "7827072",
-      "name": "PADDINGTON The Musical: Reserved Seating",
+      "name": "PADDINGTON The Musical: Reserved Seating (Capital One Cardholder Exclusives)",
       "date": "May 1 • 7:00pm",
       "location": "Al Hirschfeld Theatre • New York, NY",
       "url": "https://entertainment.capitalone.com/events/7827072"
     },
     "7827077": {
       "id": "7827077",
-      "name": "PADDINGTON The Musical: Reserved Seating",
+      "name": "PADDINGTON The Musical: Reserved Seating (Capital One Cardholder Exclusives)",
       "date": "Jun 5 • 1:00pm",
       "location": "Al Hirschfeld Theatre • New York, NY",
       "url": "https://entertainment.capitalone.com/events/7827077"
@@ -4731,7 +4731,7 @@
     },
     {
       "id": "7827058",
-      "name": "PADDINGTON The Musical: Reserved Seating",
+      "name": "PADDINGTON The Musical: Reserved Seating (Capital One Cardholder Exclusives)",
       "date": "Apr 3 • 1:00pm",
       "location": "Al Hirschfeld Theatre • New York, NY",
       "url": "https://entertainment.capitalone.com/events/7827058"
@@ -4773,7 +4773,7 @@
     },
     {
       "id": "7827072",
-      "name": "PADDINGTON The Musical: Reserved Seating",
+      "name": "PADDINGTON The Musical: Reserved Seating (Capital One Cardholder Exclusives)",
       "date": "May 1 • 7:00pm",
       "location": "Al Hirschfeld Theatre • New York, NY",
       "url": "https://entertainment.capitalone.com/events/7827072"
@@ -4794,7 +4794,7 @@
     },
     {
       "id": "7827077",
-      "name": "PADDINGTON The Musical: Reserved Seating",
+      "name": "PADDINGTON The Musical: Reserved Seating (Capital One Cardholder Exclusives)",
       "date": "Jun 5 • 1:00pm",
       "location": "Al Hirschfeld Theatre • New York, NY",
       "url": "https://entertainment.capitalone.com/events/7827077"
@@ -4831,11 +4831,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-10T17:47:45.679Z",
+  "lastSuccess": "2026-12-10T18:07:50.948Z",
   "lastError": {
     "at": "2026-12-09T22:27:53.917Z",
     "message": "Incomplete listings page count"
   },
-  "lastPrimarySuccess": "2026-12-10T17:47:45.679Z",
+  "lastPrimarySuccess": "2026-12-10T18:07:50.948Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
