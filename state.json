@@ -4831,11 +4831,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-10T18:47:45.019Z",
+  "lastSuccess": "2026-12-10T19:07:54.608Z",
   "lastError": {
     "at": "2026-12-09T22:27:53.917Z",
     "message": "Incomplete listings page count"
   },
-  "lastPrimarySuccess": "2026-12-10T18:47:45.019Z",
+  "lastPrimarySuccess": "2026-12-10T19:07:54.608Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
