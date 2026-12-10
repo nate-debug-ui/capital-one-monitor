@@ -4824,7 +4824,7 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-10T09:27:45.072Z",
+  "lastSuccess": "2026-12-10T09:42:09.398Z",
   "lastError": {
     "at": "2026-12-09T22:27:53.917Z",
     "message": "Incomplete listings page count"
