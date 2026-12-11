@@ -3778,20 +3778,6 @@
   },
   "previous": [
     {
-      "id": "7401767",
-      "name": "NCAA Division I Womens College Cup Semifinals (Vanderbilt vs Notre Dame, Duke vs Wake Forest)",
-      "date": "Dec 10 • 6:00pm",
-      "location": "WakeMed Soccer Park • Cary, NC",
-      "url": "https://entertainment.capitalone.com/events/7401767"
-    },
-    {
-      "id": "7430113",
-      "name": "Gracie Abrams: The Look at My Life Tour (GLEN N2) (Cardholder Exclusives)",
-      "date": "Dec 10 • 8:00pm",
-      "location": "Desert Diamond Arena • Glendale, AZ",
-      "url": "https://entertainment.capitalone.com/events/7430113"
-    },
-    {
       "id": "7401771",
       "name": "NCAA Mens Soccer College Cup - Semifinals (Cornell vs Marshall, Oregon St vs SMU)",
       "date": "Dec 11 • 6:00pm",
@@ -4824,11 +4810,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-10T23:47:50.338Z",
+  "lastSuccess": "2026-12-11T00:07:44.150Z",
   "lastError": {
     "at": "2026-12-09T22:27:53.917Z",
     "message": "Incomplete listings page count"
   },
-  "lastPrimarySuccess": "2026-12-10T23:47:50.338Z",
+  "lastPrimarySuccess": "2026-12-11T00:07:44.150Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
