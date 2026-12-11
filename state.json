@@ -4984,17 +4984,6 @@
   ],
   "pending": [
     {
-      "key": "event-8026915",
-      "title": "New Capital One Exclusive: SNL Live Show",
-      "event": {
-        "id": "8026915",
-        "name": "SNL Live Show",
-        "date": "Jan 30 • 10:30pm",
-        "location": "NBC Studios - NY • New York, NY",
-        "url": "https://entertainment.capitalone.com/events/8026915"
-      }
-    },
-    {
       "key": "event-8026899",
       "title": "New Capital One Exclusive: Tonight Show with Jimmy Fallon",
       "event": {
