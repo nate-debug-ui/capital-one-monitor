@@ -4982,19 +4982,7 @@
       "url": "https://entertainment.capitalone.com/events/6752227"
     }
   ],
-  "pending": [
-    {
-      "key": "event-8026917",
-      "title": "New Capital One Exclusive: PADDINGTON The Musical: Reserved Seating",
-      "event": {
-        "id": "8026917",
-        "name": "PADDINGTON The Musical: Reserved Seating",
-        "date": "Sep 4 • 7:00pm",
-        "location": "Al Hirschfeld Theatre • New York, NY",
-        "url": "https://entertainment.capitalone.com/events/8026917"
-      }
-    }
-  ],
+  "pending": [],
   "failures": 0,
   "failureEpisode": null,
   "lastSuccess": "2026-12-11T15:27:52.793Z",
