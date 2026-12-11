@@ -1514,6 +1514,13 @@
     },
     "502": {
       "done": true
+    },
+    "503": {
+      "parts": [
+        "New Capital One Exclusive: HADESTOWN At The National\n\nHADESTOWN At The National\n\nDate: Apr 9 • 7:30pm\n\nLocation: National Theatre - DC • Washington DC, DC\n\nEvent details\nhttps://entertainment.capitalone.com/events/8026891\n\nhttps://github.com/nate-debug-ui/capital-one-monitor/issues/503"
+      ],
+      "next": 0,
+      "done": false
     }
   }
 }
