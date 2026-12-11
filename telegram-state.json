@@ -1496,6 +1496,13 @@
     },
     "496": {
       "done": true
+    },
+    "497": {
+      "parts": [
+        "New Capital One Exclusive: Tonight Show with Jimmy Fallon\n\nTonight Show with Jimmy Fallon\n\nDate: Feb 11 • 3:15pm\n\nLocation: NBC Studios 30 Rock • New York, NY\n\nEvent details\nhttps://entertainment.capitalone.com/events/8026899\n\nhttps://github.com/nate-debug-ui/capital-one-monitor/issues/497"
+      ],
+      "next": 0,
+      "done": false
     }
   }
 }
