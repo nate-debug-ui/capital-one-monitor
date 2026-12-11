@@ -4984,17 +4984,6 @@
   ],
   "pending": [
     {
-      "key": "event-8026913",
-      "title": "New Capital One Exclusive: SNL Live Show",
-      "event": {
-        "id": "8026913",
-        "name": "SNL Live Show",
-        "date": "Mar 14 • 10:30pm",
-        "location": "NBC Studios - NY • New York, NY",
-        "url": "https://entertainment.capitalone.com/events/8026913"
-      }
-    },
-    {
       "key": "event-8026901",
       "title": "New Capital One Exclusive: Late Night with Seth Meyers",
       "event": {
