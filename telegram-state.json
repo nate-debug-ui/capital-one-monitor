@@ -1526,6 +1526,13 @@
     },
     "506": {
       "done": true
+    },
+    "507": {
+      "parts": [
+        "New Capital One Exclusive: PADDINGTON The Musical: Reserved Seating\n\nPADDINGTON The Musical: Reserved Seating\n\nDate: Sep 4 • 7:00pm\n\nLocation: Al Hirschfeld Theatre • New York, NY\n\nEvent details\nhttps://entertainment.capitalone.com/events/8026917\n\nhttps://github.com/nate-debug-ui/capital-one-monitor/issues/507"
+      ],
+      "next": 0,
+      "done": false
     }
   }
 }
