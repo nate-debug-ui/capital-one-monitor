@@ -1535,6 +1535,13 @@
     },
     "509": {
       "done": true
+    },
+    "510": {
+      "parts": [
+        "New Capital One Exclusive: Arnold Palmer Invitational: 18th Hole Skybox\n\nArnold Palmer Invitational: 18th Hole Skybox\n\nDate: Mar 18 • 10:00am\n\nLocation: Bay Hill Club and Lodge • Orlando, FL\n\nEvent details\nhttps://entertainment.capitalone.com/events/8026839\n\nhttps://github.com/nate-debug-ui/capital-one-monitor/issues/510"
+      ],
+      "next": 0,
+      "done": false
     }
   }
 }
