@@ -1505,6 +1505,13 @@
     },
     "499": {
       "done": true
+    },
+    "500": {
+      "parts": [
+        "New Capital One Exclusive: OH, MARY! At The National\n\nOH, MARY! At The National\n\nDate: Feb 14 • 2:00pm\n\nLocation: National Theatre - DC • Washington DC, DC\n\nEvent details\nhttps://entertainment.capitalone.com/events/8026849\n\nhttps://github.com/nate-debug-ui/capital-one-monitor/issues/500"
+      ],
+      "next": 0,
+      "done": false
     }
   }
 }
