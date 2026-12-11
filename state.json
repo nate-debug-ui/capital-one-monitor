@@ -3775,6 +3775,34 @@
       "location": "Bazaar Meat by Jose Andres • Miami Beach, FL",
       "url": "https://entertainment.capitalone.com/events/7999630"
     },
+    "8026825": {
+      "id": "8026825",
+      "name": "Arnold Palmer Invitational: Pro-Am Experience",
+      "date": "Mar 17 • 11:59pm",
+      "location": "Bay Hill Club and Lodge • Orlando, FL",
+      "url": "https://entertainment.capitalone.com/events/8026825"
+    },
+    "8026827": {
+      "id": "8026827",
+      "name": "Arnold Palmer Invitational: Honorary Observer Package",
+      "date": "Mar 18 • 10:00am",
+      "location": "Bay Hill Club and Lodge • Orlando, FL",
+      "url": "https://entertainment.capitalone.com/events/8026827"
+    },
+    "8026839": {
+      "id": "8026839",
+      "name": "Arnold Palmer Invitational: 18th Hole Skybox",
+      "date": "Mar 18 • 10:00am",
+      "location": "Bay Hill Club and Lodge • Orlando, FL",
+      "url": "https://entertainment.capitalone.com/events/8026839"
+    },
+    "8026843": {
+      "id": "8026843",
+      "name": "OH, MARY! At The National",
+      "date": "Feb 12 • 7:30pm",
+      "location": "National Theatre - DC • Washington DC, DC",
+      "url": "https://entertainment.capitalone.com/events/8026843"
+    },
     "8026845": {
       "id": "8026845",
       "name": "OH, MARY! At The National",
@@ -3802,6 +3830,13 @@
       "date": "Apr 9 • 7:30pm",
       "location": "National Theatre - DC • Washington DC, DC",
       "url": "https://entertainment.capitalone.com/events/8026891"
+    },
+    "8026893": {
+      "id": "8026893",
+      "name": "HADESTOWN At The National",
+      "date": "Apr 10 • 2:00pm",
+      "location": "National Theatre - DC • Washington DC, DC",
+      "url": "https://entertainment.capitalone.com/events/8026893"
     },
     "8026895": {
       "id": "8026895",
@@ -4485,6 +4520,13 @@
       "url": "https://entertainment.capitalone.com/events/7538325"
     },
     {
+      "id": "8026843",
+      "name": "OH, MARY! At The National",
+      "date": "Feb 12 • 7:30pm",
+      "location": "National Theatre - DC • Washington DC, DC",
+      "url": "https://entertainment.capitalone.com/events/8026843"
+    },
+    {
       "id": "7430177",
       "name": "Gracie Abrams: The Look at My Life Tour (CHI N2) (Cardholder Exclusives)",
       "date": "Feb 12 • 8:00pm",
@@ -4716,6 +4758,27 @@
       "url": "https://entertainment.capitalone.com/events/7430033"
     },
     {
+      "id": "8026825",
+      "name": "Arnold Palmer Invitational: Pro-Am Experience",
+      "date": "Mar 17 • 11:59pm",
+      "location": "Bay Hill Club and Lodge • Orlando, FL",
+      "url": "https://entertainment.capitalone.com/events/8026825"
+    },
+    {
+      "id": "8026839",
+      "name": "Arnold Palmer Invitational: 18th Hole Skybox",
+      "date": "Mar 18 • 10:00am",
+      "location": "Bay Hill Club and Lodge • Orlando, FL",
+      "url": "https://entertainment.capitalone.com/events/8026839"
+    },
+    {
+      "id": "8026827",
+      "name": "Arnold Palmer Invitational: Honorary Observer Package",
+      "date": "Mar 18 • 10:00am",
+      "location": "Bay Hill Club and Lodge • Orlando, FL",
+      "url": "https://entertainment.capitalone.com/events/8026827"
+    },
+    {
       "id": "7968834",
       "name": "A Tokyo-Neapolitan Story at Pizza Studio Tamaki",
       "date": "Mar 18 • 6:30pm",
@@ -4877,6 +4940,13 @@
       "url": "https://entertainment.capitalone.com/events/8026891"
     },
     {
+      "id": "8026893",
+      "name": "HADESTOWN At The National",
+      "date": "Apr 10 • 2:00pm",
+      "location": "National Theatre - DC • Washington DC, DC",
+      "url": "https://entertainment.capitalone.com/events/8026893"
+    },
+    {
       "id": "8026895",
       "name": "HADESTOWN At The National",
       "date": "Apr 10 • 7:30pm",
@@ -4982,14 +5052,70 @@
       "url": "https://entertainment.capitalone.com/events/6752227"
     }
   ],
-  "pending": [],
-  "failures": 1,
-  "failureEpisode": "2026-12-11T15:47:31.953Z",
-  "lastSuccess": "2026-12-11T15:27:52.793Z",
+  "pending": [
+    {
+      "key": "event-8026843",
+      "title": "New Capital One Exclusive: OH, MARY! At The National",
+      "event": {
+        "id": "8026843",
+        "name": "OH, MARY! At The National",
+        "date": "Feb 12 • 7:30pm",
+        "location": "National Theatre - DC • Washington DC, DC",
+        "url": "https://entertainment.capitalone.com/events/8026843"
+      }
+    },
+    {
+      "key": "event-8026825",
+      "title": "New Capital One Exclusive: Arnold Palmer Invitational: Pro-Am Experience",
+      "event": {
+        "id": "8026825",
+        "name": "Arnold Palmer Invitational: Pro-Am Experience",
+        "date": "Mar 17 • 11:59pm",
+        "location": "Bay Hill Club and Lodge • Orlando, FL",
+        "url": "https://entertainment.capitalone.com/events/8026825"
+      }
+    },
+    {
+      "key": "event-8026839",
+      "title": "New Capital One Exclusive: Arnold Palmer Invitational: 18th Hole Skybox",
+      "event": {
+        "id": "8026839",
+        "name": "Arnold Palmer Invitational: 18th Hole Skybox",
+        "date": "Mar 18 • 10:00am",
+        "location": "Bay Hill Club and Lodge • Orlando, FL",
+        "url": "https://entertainment.capitalone.com/events/8026839"
+      }
+    },
+    {
+      "key": "event-8026827",
+      "title": "New Capital One Exclusive: Arnold Palmer Invitational: Honorary Observer Package",
+      "event": {
+        "id": "8026827",
+        "name": "Arnold Palmer Invitational: Honorary Observer Package",
+        "date": "Mar 18 • 10:00am",
+        "location": "Bay Hill Club and Lodge • Orlando, FL",
+        "url": "https://entertainment.capitalone.com/events/8026827"
+      }
+    },
+    {
+      "key": "event-8026893",
+      "title": "New Capital One Exclusive: HADESTOWN At The National",
+      "event": {
+        "id": "8026893",
+        "name": "HADESTOWN At The National",
+        "date": "Apr 10 • 2:00pm",
+        "location": "National Theatre - DC • Washington DC, DC",
+        "url": "https://entertainment.capitalone.com/events/8026893"
+      }
+    }
+  ],
+  "failures": 0,
+  "failureEpisode": null,
+  "lastSuccess": "2026-12-11T16:07:55.595Z",
   "lastError": {
     "at": "2026-12-11T15:47:31.953Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-11T15:27:52.793Z",
+  "lastPrimarySuccess": "2026-12-11T16:07:55.595Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
