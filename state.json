@@ -3774,6 +3774,90 @@
       "date": "Feb 27 • 6:30pm",
       "location": "Bazaar Meat by Jose Andres • Miami Beach, FL",
       "url": "https://entertainment.capitalone.com/events/7999630"
+    },
+    "8026845": {
+      "id": "8026845",
+      "name": "OH, MARY! At The National",
+      "date": "Feb 13 • 2:00pm",
+      "location": "National Theatre - DC • Washington DC, DC",
+      "url": "https://entertainment.capitalone.com/events/8026845"
+    },
+    "8026847": {
+      "id": "8026847",
+      "name": "OH, MARY! At The National",
+      "date": "Feb 13 • 7:30pm",
+      "location": "National Theatre - DC • Washington DC, DC",
+      "url": "https://entertainment.capitalone.com/events/8026847"
+    },
+    "8026849": {
+      "id": "8026849",
+      "name": "OH, MARY! At The National",
+      "date": "Feb 14 • 2:00pm",
+      "location": "National Theatre - DC • Washington DC, DC",
+      "url": "https://entertainment.capitalone.com/events/8026849"
+    },
+    "8026891": {
+      "id": "8026891",
+      "name": "HADESTOWN At The National",
+      "date": "Apr 9 • 7:30pm",
+      "location": "National Theatre - DC • Washington DC, DC",
+      "url": "https://entertainment.capitalone.com/events/8026891"
+    },
+    "8026895": {
+      "id": "8026895",
+      "name": "HADESTOWN At The National",
+      "date": "Apr 10 • 7:30pm",
+      "location": "National Theatre - DC • Washington DC, DC",
+      "url": "https://entertainment.capitalone.com/events/8026895"
+    },
+    "8026897": {
+      "id": "8026897",
+      "name": "HADESTOWN At The National",
+      "date": "Apr 11 • 2:00pm",
+      "location": "National Theatre - DC • Washington DC, DC",
+      "url": "https://entertainment.capitalone.com/events/8026897"
+    },
+    "8026899": {
+      "id": "8026899",
+      "name": "Tonight Show with Jimmy Fallon",
+      "date": "Feb 11 • 3:15pm",
+      "location": "NBC Studios 30 Rock • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8026899"
+    },
+    "8026901": {
+      "id": "8026901",
+      "name": "Late Night with Seth Meyers",
+      "date": "Mar 29 • 4:45pm",
+      "location": "NBC Studios 30 Rock • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8026901"
+    },
+    "8026913": {
+      "id": "8026913",
+      "name": "SNL Live Show",
+      "date": "Mar 14 • 10:30pm",
+      "location": "NBC Studios - NY • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8026913"
+    },
+    "8026915": {
+      "id": "8026915",
+      "name": "SNL Live Show",
+      "date": "Jan 30 • 10:30pm",
+      "location": "NBC Studios - NY • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8026915"
+    },
+    "8026917": {
+      "id": "8026917",
+      "name": "PADDINGTON The Musical: Reserved Seating",
+      "date": "Sep 4 • 7:00pm",
+      "location": "Al Hirschfeld Theatre • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8026917"
+    },
+    "8026919": {
+      "id": "8026919",
+      "name": "PADDINGTON The Musical: Reserved Seating",
+      "date": "Aug 7 • 1:00pm",
+      "location": "Al Hirschfeld Theatre • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8026919"
     }
   },
   "previous": [
@@ -4128,6 +4212,13 @@
       "url": "https://entertainment.capitalone.com/events/7983688"
     },
     {
+      "id": "7983694",
+      "name": "Sugar Bowl CFP Semifinals (Capital One Cardholder Exclusives)",
+      "date": "Jan 15 • 6:30pm",
+      "location": "Caesars Superdome • New Orleans, LA",
+      "url": "https://entertainment.capitalone.com/events/7983694"
+    },
+    {
       "id": "7901944",
       "name": "Outstanding in the Field - Jupiter Creamery",
       "date": "Jan 16 • 2:00pm",
@@ -4317,6 +4408,13 @@
       "url": "https://entertainment.capitalone.com/events/7901958"
     },
     {
+      "id": "8026915",
+      "name": "SNL Live Show",
+      "date": "Jan 30 • 10:30pm",
+      "location": "NBC Studios - NY • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8026915"
+    },
+    {
       "id": "7430137",
       "name": "Gracie Abrams: The Look at My Life Tour (PDX N1) (Cardholder Exclusives)",
       "date": "Jan 31 • 8:00pm",
@@ -4366,6 +4464,13 @@
       "url": "https://entertainment.capitalone.com/events/7968892"
     },
     {
+      "id": "8026899",
+      "name": "Tonight Show with Jimmy Fallon",
+      "date": "Feb 11 • 3:15pm",
+      "location": "NBC Studios 30 Rock • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8026899"
+    },
+    {
       "id": "7430175",
       "name": "Gracie Abrams: The Look at My Life Tour (CHI N1) (Cardholder Exclusives)",
       "date": "Feb 11 • 8:00pm",
@@ -4387,11 +4492,32 @@
       "url": "https://entertainment.capitalone.com/events/7430177"
     },
     {
+      "id": "8026845",
+      "name": "OH, MARY! At The National",
+      "date": "Feb 13 • 2:00pm",
+      "location": "National Theatre - DC • Washington DC, DC",
+      "url": "https://entertainment.capitalone.com/events/8026845"
+    },
+    {
       "id": "7431873",
       "name": "Milwaukee Bucks at Washington Wizards",
       "date": "Feb 13 • 7:00pm",
       "location": "Capital One Arena • Washington, DC",
       "url": "https://entertainment.capitalone.com/events/7431873"
+    },
+    {
+      "id": "8026847",
+      "name": "OH, MARY! At The National",
+      "date": "Feb 13 • 7:30pm",
+      "location": "National Theatre - DC • Washington DC, DC",
+      "url": "https://entertainment.capitalone.com/events/8026847"
+    },
+    {
+      "id": "8026849",
+      "name": "OH, MARY! At The National",
+      "date": "Feb 14 • 2:00pm",
+      "location": "National Theatre - DC • Washington DC, DC",
+      "url": "https://entertainment.capitalone.com/events/8026849"
     },
     {
       "id": "7430059",
@@ -4569,6 +4695,13 @@
       "url": "https://entertainment.capitalone.com/events/7430183"
     },
     {
+      "id": "8026913",
+      "name": "SNL Live Show",
+      "date": "Mar 14 • 10:30pm",
+      "location": "NBC Studios - NY • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8026913"
+    },
+    {
       "id": "7430031",
       "name": "Gracie Abrams: The Look at My Life Tour (BK N1) (Cardholder Exclusives)",
       "date": "Mar 16 • 8:00pm",
@@ -4688,6 +4821,13 @@
       "url": "https://entertainment.capitalone.com/events/7431451"
     },
     {
+      "id": "8026901",
+      "name": "Late Night with Seth Meyers",
+      "date": "Mar 29 • 4:45pm",
+      "location": "NBC Studios 30 Rock • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8026901"
+    },
+    {
       "id": "7538329",
       "name": "Co-Captain of the Game Chicago Bulls vs. Washington Wizards",
       "date": "Mar 31 • 7:00pm",
@@ -4730,11 +4870,32 @@
       "url": "https://entertainment.capitalone.com/events/6752215"
     },
     {
+      "id": "8026891",
+      "name": "HADESTOWN At The National",
+      "date": "Apr 9 • 7:30pm",
+      "location": "National Theatre - DC • Washington DC, DC",
+      "url": "https://entertainment.capitalone.com/events/8026891"
+    },
+    {
+      "id": "8026895",
+      "name": "HADESTOWN At The National",
+      "date": "Apr 10 • 7:30pm",
+      "location": "National Theatre - DC • Washington DC, DC",
+      "url": "https://entertainment.capitalone.com/events/8026895"
+    },
+    {
       "id": "6752217",
       "name": "2027 NCAA Mens Frozen Four - Championship",
       "date": "Apr 10 • 11:59pm",
       "location": "Capital One Arena • Washington, DC",
       "url": "https://entertainment.capitalone.com/events/6752217"
+    },
+    {
+      "id": "8026897",
+      "name": "HADESTOWN At The National",
+      "date": "Apr 11 • 2:00pm",
+      "location": "National Theatre - DC • Washington DC, DC",
+      "url": "https://entertainment.capitalone.com/events/8026897"
     },
     {
       "id": "7431959",
@@ -4786,6 +4947,20 @@
       "url": "https://entertainment.capitalone.com/events/7983734"
     },
     {
+      "id": "8026919",
+      "name": "PADDINGTON The Musical: Reserved Seating",
+      "date": "Aug 7 • 1:00pm",
+      "location": "Al Hirschfeld Theatre • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8026919"
+    },
+    {
+      "id": "8026917",
+      "name": "PADDINGTON The Musical: Reserved Seating",
+      "date": "Sep 4 • 7:00pm",
+      "location": "Al Hirschfeld Theatre • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8026917"
+    },
+    {
       "id": "6752221",
       "name": "2028 NCAA Mens Frozen Four - All Session (4/6 and 4/8)",
       "date": "Apr 6 • 10:59am",
@@ -4807,14 +4982,147 @@
       "url": "https://entertainment.capitalone.com/events/6752227"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "event-8026915",
+      "title": "New Capital One Exclusive: SNL Live Show",
+      "event": {
+        "id": "8026915",
+        "name": "SNL Live Show",
+        "date": "Jan 30 • 10:30pm",
+        "location": "NBC Studios - NY • New York, NY",
+        "url": "https://entertainment.capitalone.com/events/8026915"
+      }
+    },
+    {
+      "key": "event-8026899",
+      "title": "New Capital One Exclusive: Tonight Show with Jimmy Fallon",
+      "event": {
+        "id": "8026899",
+        "name": "Tonight Show with Jimmy Fallon",
+        "date": "Feb 11 • 3:15pm",
+        "location": "NBC Studios 30 Rock • New York, NY",
+        "url": "https://entertainment.capitalone.com/events/8026899"
+      }
+    },
+    {
+      "key": "event-8026845",
+      "title": "New Capital One Exclusive: OH, MARY! At The National",
+      "event": {
+        "id": "8026845",
+        "name": "OH, MARY! At The National",
+        "date": "Feb 13 • 2:00pm",
+        "location": "National Theatre - DC • Washington DC, DC",
+        "url": "https://entertainment.capitalone.com/events/8026845"
+      }
+    },
+    {
+      "key": "event-8026847",
+      "title": "New Capital One Exclusive: OH, MARY! At The National",
+      "event": {
+        "id": "8026847",
+        "name": "OH, MARY! At The National",
+        "date": "Feb 13 • 7:30pm",
+        "location": "National Theatre - DC • Washington DC, DC",
+        "url": "https://entertainment.capitalone.com/events/8026847"
+      }
+    },
+    {
+      "key": "event-8026849",
+      "title": "New Capital One Exclusive: OH, MARY! At The National",
+      "event": {
+        "id": "8026849",
+        "name": "OH, MARY! At The National",
+        "date": "Feb 14 • 2:00pm",
+        "location": "National Theatre - DC • Washington DC, DC",
+        "url": "https://entertainment.capitalone.com/events/8026849"
+      }
+    },
+    {
+      "key": "event-8026913",
+      "title": "New Capital One Exclusive: SNL Live Show",
+      "event": {
+        "id": "8026913",
+        "name": "SNL Live Show",
+        "date": "Mar 14 • 10:30pm",
+        "location": "NBC Studios - NY • New York, NY",
+        "url": "https://entertainment.capitalone.com/events/8026913"
+      }
+    },
+    {
+      "key": "event-8026901",
+      "title": "New Capital One Exclusive: Late Night with Seth Meyers",
+      "event": {
+        "id": "8026901",
+        "name": "Late Night with Seth Meyers",
+        "date": "Mar 29 • 4:45pm",
+        "location": "NBC Studios 30 Rock • New York, NY",
+        "url": "https://entertainment.capitalone.com/events/8026901"
+      }
+    },
+    {
+      "key": "event-8026891",
+      "title": "New Capital One Exclusive: HADESTOWN At The National",
+      "event": {
+        "id": "8026891",
+        "name": "HADESTOWN At The National",
+        "date": "Apr 9 • 7:30pm",
+        "location": "National Theatre - DC • Washington DC, DC",
+        "url": "https://entertainment.capitalone.com/events/8026891"
+      }
+    },
+    {
+      "key": "event-8026895",
+      "title": "New Capital One Exclusive: HADESTOWN At The National",
+      "event": {
+        "id": "8026895",
+        "name": "HADESTOWN At The National",
+        "date": "Apr 10 • 7:30pm",
+        "location": "National Theatre - DC • Washington DC, DC",
+        "url": "https://entertainment.capitalone.com/events/8026895"
+      }
+    },
+    {
+      "key": "event-8026897",
+      "title": "New Capital One Exclusive: HADESTOWN At The National",
+      "event": {
+        "id": "8026897",
+        "name": "HADESTOWN At The National",
+        "date": "Apr 11 • 2:00pm",
+        "location": "National Theatre - DC • Washington DC, DC",
+        "url": "https://entertainment.capitalone.com/events/8026897"
+      }
+    },
+    {
+      "key": "event-8026919",
+      "title": "New Capital One Exclusive: PADDINGTON The Musical: Reserved Seating",
+      "event": {
+        "id": "8026919",
+        "name": "PADDINGTON The Musical: Reserved Seating",
+        "date": "Aug 7 • 1:00pm",
+        "location": "Al Hirschfeld Theatre • New York, NY",
+        "url": "https://entertainment.capitalone.com/events/8026919"
+      }
+    },
+    {
+      "key": "event-8026917",
+      "title": "New Capital One Exclusive: PADDINGTON The Musical: Reserved Seating",
+      "event": {
+        "id": "8026917",
+        "name": "PADDINGTON The Musical: Reserved Seating",
+        "date": "Sep 4 • 7:00pm",
+        "location": "Al Hirschfeld Theatre • New York, NY",
+        "url": "https://entertainment.capitalone.com/events/8026917"
+      }
+    }
+  ],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-11T15:07:42.208Z",
+  "lastSuccess": "2026-12-11T15:27:52.793Z",
   "lastError": {
     "at": "2026-12-09T22:27:53.917Z",
     "message": "Incomplete listings page count"
   },
-  "lastPrimarySuccess": "2026-12-11T15:07:42.208Z",
+  "lastPrimarySuccess": "2026-12-11T15:27:52.793Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
