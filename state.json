@@ -4984,17 +4984,6 @@
   ],
   "pending": [
     {
-      "key": "event-8026901",
-      "title": "New Capital One Exclusive: Late Night with Seth Meyers",
-      "event": {
-        "id": "8026901",
-        "name": "Late Night with Seth Meyers",
-        "date": "Mar 29 • 4:45pm",
-        "location": "NBC Studios 30 Rock • New York, NY",
-        "url": "https://entertainment.capitalone.com/events/8026901"
-      }
-    },
-    {
       "key": "event-8026891",
       "title": "New Capital One Exclusive: HADESTOWN At The National",
       "event": {
