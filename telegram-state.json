@@ -1495,11 +1495,7 @@
       "done": true
     },
     "496": {
-      "parts": [
-        "New Capital One Exclusive: SNL Live Show\n\nSNL Live Show\n\nDate: Jan 30 • 10:30pm\n\nLocation: NBC Studios - NY • New York, NY\n\nEvent details\nhttps://entertainment.capitalone.com/events/8026915\n\nhttps://github.com/nate-debug-ui/capital-one-monitor/issues/496"
-      ],
-      "next": 1,
-      "done": false
+      "done": true
     }
   }
 }
