@@ -1538,6 +1538,13 @@
     },
     "510": {
       "done": true
+    },
+    "511": {
+      "parts": [
+        "New Capital One Exclusive: Arnold Palmer Invitational: Honorary Observer Package\n\nArnold Palmer Invitational: Honorary Observer Package\n\nDate: Mar 18 • 10:00am\n\nLocation: Bay Hill Club and Lodge • Orlando, FL\n\nEvent details\nhttps://entertainment.capitalone.com/events/8026827\n\nhttps://github.com/nate-debug-ui/capital-one-monitor/issues/511"
+      ],
+      "next": 0,
+      "done": false
     }
   }
 }
