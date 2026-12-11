@@ -3714,7 +3714,7 @@
     },
     "7983722": {
       "id": "7983722",
-      "name": "Arnold Palmer Invitational: 16th Tee Dinner and Golf (Capital One Cardholder Exclusives)",
+      "name": "Arnold Palmer Invitational: 16th Tee Dinner and Golf",
       "date": "Mar 19 • 10:00am",
       "location": "Bay Hill Club and Lodge • Orlando, FL",
       "url": "https://entertainment.capitalone.com/events/7983722"
@@ -4787,7 +4787,7 @@
     },
     {
       "id": "7983722",
-      "name": "Arnold Palmer Invitational: 16th Tee Dinner and Golf (Capital One Cardholder Exclusives)",
+      "name": "Arnold Palmer Invitational: 16th Tee Dinner and Golf",
       "date": "Mar 19 • 10:00am",
       "location": "Bay Hill Club and Lodge • Orlando, FL",
       "url": "https://entertainment.capitalone.com/events/7983722"
@@ -5055,11 +5055,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-11T16:07:55.595Z",
+  "lastSuccess": "2026-12-11T16:27:55.067Z",
   "lastError": {
     "at": "2026-12-11T15:47:31.953Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-11T16:07:55.595Z",
+  "lastPrimarySuccess": "2026-12-11T16:27:55.067Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
