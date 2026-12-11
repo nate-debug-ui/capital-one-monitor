@@ -4984,17 +4984,6 @@
   ],
   "pending": [
     {
-      "key": "event-8026899",
-      "title": "New Capital One Exclusive: Tonight Show with Jimmy Fallon",
-      "event": {
-        "id": "8026899",
-        "name": "Tonight Show with Jimmy Fallon",
-        "date": "Feb 11 • 3:15pm",
-        "location": "NBC Studios 30 Rock • New York, NY",
-        "url": "https://entertainment.capitalone.com/events/8026899"
-      }
-    },
-    {
       "key": "event-8026845",
       "title": "New Capital One Exclusive: OH, MARY! At The National",
       "event": {
