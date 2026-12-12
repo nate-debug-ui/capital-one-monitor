@@ -1880,7 +1880,7 @@
     },
     "7401775": {
       "id": "7401775",
-      "name": "NCAA Mens Soccer College Cup - Championship",
+      "name": "NCAA Mens Soccer College Cup - Championship (Marshall vs Oregon St)",
       "date": "Dec 14 • 7:00pm",
       "location": "WakeMed Soccer Park • Cary, NC",
       "url": "https://entertainment.capitalone.com/events/7401775"
@@ -3961,7 +3961,7 @@
     },
     {
       "id": "7401775",
-      "name": "NCAA Mens Soccer College Cup - Championship",
+      "name": "NCAA Mens Soccer College Cup - Championship (Marshall vs Oregon St)",
       "date": "Dec 14 • 7:00pm",
       "location": "WakeMed Soccer Park • Cary, NC",
       "url": "https://entertainment.capitalone.com/events/7401775"
@@ -5020,11 +5020,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-12T13:27:42.216Z",
+  "lastSuccess": "2026-12-12T13:47:44.583Z",
   "lastError": {
     "at": "2026-12-11T15:47:31.953Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-12T13:27:42.216Z",
+  "lastPrimarySuccess": "2026-12-12T13:47:44.583Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
