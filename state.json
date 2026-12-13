@@ -3897,34 +3897,6 @@
   },
   "previous": [
     {
-      "id": "7283702",
-      "name": "WAITRESS at The National",
-      "date": "Dec 12 • 2:00pm",
-      "location": "National Theatre - DC • Washington DC, DC",
-      "url": "https://entertainment.capitalone.com/events/7283702"
-    },
-    {
-      "id": "7667436",
-      "name": "WICKED on Broadway Exclusive Experience",
-      "date": "Dec 12 • 5:00pm",
-      "location": "Gershwin Theatre • New York, NY",
-      "url": "https://entertainment.capitalone.com/events/7667436"
-    },
-    {
-      "id": "7283706",
-      "name": "WAITRESS at The National",
-      "date": "Dec 12 • 7:30pm",
-      "location": "National Theatre - DC • Washington DC, DC",
-      "url": "https://entertainment.capitalone.com/events/7283706"
-    },
-    {
-      "id": "7719557",
-      "name": "SNL Dress Rehearsal",
-      "date": "Dec 12 • 8:00pm",
-      "location": "NBC Studios - NY • New York, NY",
-      "url": "https://entertainment.capitalone.com/events/7719557"
-    },
-    {
       "id": "7283718",
       "name": "WAITRESS at The National",
       "date": "Dec 13 • 2:00pm",
@@ -5020,11 +4992,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-12T23:47:55.599Z",
+  "lastSuccess": "2026-12-13T00:07:42.955Z",
   "lastError": {
     "at": "2026-12-11T15:47:31.953Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-12T23:47:55.599Z",
+  "lastPrimarySuccess": "2026-12-13T00:07:42.955Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
