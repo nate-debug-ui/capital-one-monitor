@@ -4992,11 +4992,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-13T17:48:20.632Z",
+  "lastSuccess": "2026-12-13T18:07:43.972Z",
   "lastError": {
     "at": "2026-12-11T15:47:31.953Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-13T17:47:40.730Z",
+  "lastPrimarySuccess": "2026-12-13T18:07:43.972Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
