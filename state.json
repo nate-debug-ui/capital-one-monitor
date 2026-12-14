@@ -3882,14 +3882,14 @@
     },
     "8026917": {
       "id": "8026917",
-      "name": "PADDINGTON The Musical: Reserved Seating",
+      "name": "PADDINGTON The Musical: Reserved Seating (Capital One Cardholder Exclusives)",
       "date": "Sep 4 • 7:00pm",
       "location": "Al Hirschfeld Theatre • New York, NY",
       "url": "https://entertainment.capitalone.com/events/8026917"
     },
     "8026919": {
       "id": "8026919",
-      "name": "PADDINGTON The Musical: Reserved Seating",
+      "name": "PADDINGTON The Musical: Reserved Seating (Capital One Cardholder Exclusives)",
       "date": "Aug 7 • 1:00pm",
       "location": "Al Hirschfeld Theatre • New York, NY",
       "url": "https://entertainment.capitalone.com/events/8026919"
@@ -4934,14 +4934,14 @@
     },
     {
       "id": "8026919",
-      "name": "PADDINGTON The Musical: Reserved Seating",
+      "name": "PADDINGTON The Musical: Reserved Seating (Capital One Cardholder Exclusives)",
       "date": "Aug 7 • 1:00pm",
       "location": "Al Hirschfeld Theatre • New York, NY",
       "url": "https://entertainment.capitalone.com/events/8026919"
     },
     {
       "id": "8026917",
-      "name": "PADDINGTON The Musical: Reserved Seating",
+      "name": "PADDINGTON The Musical: Reserved Seating (Capital One Cardholder Exclusives)",
       "date": "Sep 4 • 7:00pm",
       "location": "Al Hirschfeld Theatre • New York, NY",
       "url": "https://entertainment.capitalone.com/events/8026917"
@@ -4971,11 +4971,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-14T16:07:44.503Z",
+  "lastSuccess": "2026-12-14T16:27:46.022Z",
   "lastError": {
     "at": "2026-12-11T15:47:31.953Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-14T16:07:44.503Z",
+  "lastPrimarySuccess": "2026-12-14T16:27:46.022Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
