@@ -3893,6 +3893,27 @@
       "date": "Aug 7 • 1:00pm",
       "location": "Al Hirschfeld Theatre • New York, NY",
       "url": "https://entertainment.capitalone.com/events/8026919"
+    },
+    "8044806": {
+      "id": "8044806",
+      "name": "Coastal Suite at The Genesis Invitational",
+      "date": "Feb 20 • 9:00am",
+      "location": "Riviera Country Club - CA • Pacific Palisades, CA",
+      "url": "https://entertainment.capitalone.com/events/8044806"
+    },
+    "8044808": {
+      "id": "8044808",
+      "name": "Honorary Observer at The Genesis Invitational",
+      "date": "Feb 21 • 9:00am",
+      "location": "Riviera Country Club - CA • Pacific Palisades, CA",
+      "url": "https://entertainment.capitalone.com/events/8044808"
+    },
+    "8044816": {
+      "id": "8044816",
+      "name": "Coastal Suite at The Genesis Invitational",
+      "date": "Feb 21 • 9:00am",
+      "location": "Riviera Country Club - CA • Pacific Palisades, CA",
+      "url": "https://entertainment.capitalone.com/events/8044816"
     }
   },
   "previous": [
@@ -4464,6 +4485,27 @@
       "url": "https://entertainment.capitalone.com/events/7538243"
     },
     {
+      "id": "8044806",
+      "name": "Coastal Suite at The Genesis Invitational",
+      "date": "Feb 20 • 9:00am",
+      "location": "Riviera Country Club - CA • Pacific Palisades, CA",
+      "url": "https://entertainment.capitalone.com/events/8044806"
+    },
+    {
+      "id": "8044816",
+      "name": "Coastal Suite at The Genesis Invitational",
+      "date": "Feb 21 • 9:00am",
+      "location": "Riviera Country Club - CA • Pacific Palisades, CA",
+      "url": "https://entertainment.capitalone.com/events/8044816"
+    },
+    {
+      "id": "8044808",
+      "name": "Honorary Observer at The Genesis Invitational",
+      "date": "Feb 21 • 9:00am",
+      "location": "Riviera Country Club - CA • Pacific Palisades, CA",
+      "url": "https://entertainment.capitalone.com/events/8044808"
+    },
+    {
       "id": "7983712",
       "name": "Late Night with Seth Meyers (Capital One Cardholder Exclusives)",
       "date": "Feb 22 • 4:45pm",
@@ -4926,14 +4968,48 @@
       "url": "https://entertainment.capitalone.com/events/6752227"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "event-8044806",
+      "title": "New Capital One Exclusive: Coastal Suite at The Genesis Invitational",
+      "event": {
+        "id": "8044806",
+        "name": "Coastal Suite at The Genesis Invitational",
+        "date": "Feb 20 • 9:00am",
+        "location": "Riviera Country Club - CA • Pacific Palisades, CA",
+        "url": "https://entertainment.capitalone.com/events/8044806"
+      }
+    },
+    {
+      "key": "event-8044816",
+      "title": "New Capital One Exclusive: Coastal Suite at The Genesis Invitational",
+      "event": {
+        "id": "8044816",
+        "name": "Coastal Suite at The Genesis Invitational",
+        "date": "Feb 21 • 9:00am",
+        "location": "Riviera Country Club - CA • Pacific Palisades, CA",
+        "url": "https://entertainment.capitalone.com/events/8044816"
+      }
+    },
+    {
+      "key": "event-8044808",
+      "title": "New Capital One Exclusive: Honorary Observer at The Genesis Invitational",
+      "event": {
+        "id": "8044808",
+        "name": "Honorary Observer at The Genesis Invitational",
+        "date": "Feb 21 • 9:00am",
+        "location": "Riviera Country Club - CA • Pacific Palisades, CA",
+        "url": "https://entertainment.capitalone.com/events/8044808"
+      }
+    }
+  ],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-15T15:07:53.381Z",
+  "lastSuccess": "2026-12-15T15:27:51.797Z",
   "lastError": {
     "at": "2026-12-11T15:47:31.953Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-15T15:07:53.381Z",
+  "lastPrimarySuccess": "2026-12-15T15:27:51.797Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
