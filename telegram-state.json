@@ -1571,6 +1571,13 @@
     },
     "521": {
       "done": true
+    },
+    "522": {
+      "parts": [
+        "New Capital One Exclusive: Boise State Broncos at Texas Longhorns (College Football Playoff First Round)\n\nBoise State Broncos at Texas Longhorns (College Football Playoff First Round)\n\nDate: Dec 19 • 2:30pm\n\nLocation: Darrell K Royal - Texas Memorial Stadium • Austin, TX\n\nEvent details\nhttps://entertainment.capitalone.com/events/7852104\n\nhttps://github.com/nate-debug-ui/capital-one-monitor/issues/522"
+      ],
+      "next": 0,
+      "done": false
     }
   }
 }
