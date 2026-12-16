@@ -3953,13 +3953,6 @@
   },
   "previous": [
     {
-      "id": "7622264",
-      "name": "2026 iHeartRadio Jingle Ball Tickets - Philadelphia (Capital One Exclusive)",
-      "date": "Dec 15 • 7:30pm",
-      "location": "Xfinity Mobile Arena • Philadelphia, PA",
-      "url": "https://entertainment.capitalone.com/events/7622264"
-    },
-    {
       "id": "7747709",
       "name": "Late Night with Seth Meyers",
       "date": "Dec 16 • 6:30pm",
@@ -5041,11 +5034,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-15T23:48:08.488Z",
+  "lastSuccess": "2026-12-16T00:07:57.319Z",
   "lastError": {
     "at": "2026-12-15T15:47:37.724Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-15T23:48:08.488Z",
+  "lastPrimarySuccess": "2026-12-16T00:07:57.319Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
