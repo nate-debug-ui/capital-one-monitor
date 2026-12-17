@@ -5020,7 +5020,7 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-17T16:27:44.692Z",
+  "lastSuccess": "2026-12-17T16:37:53.703Z",
   "lastError": {
     "at": "2026-12-15T15:47:37.724Z",
     "message": "Listings changed during pagination"
