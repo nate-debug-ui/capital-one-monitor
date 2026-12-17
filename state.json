@@ -3953,13 +3953,6 @@
   },
   "previous": [
     {
-      "id": "7747709",
-      "name": "Late Night with Seth Meyers",
-      "date": "Dec 16 • 6:30pm",
-      "location": "NBC Studios - NY • New York, NY",
-      "url": "https://entertainment.capitalone.com/events/7747709"
-    },
-    {
       "id": "6455533",
       "name": "NCAA Womens Volleyball Championship - Semi Finals (Penn State vs Louisville, Wisconsin vs Pittsburgh)",
       "date": "Dec 17 • 5:30pm",
@@ -4842,13 +4835,6 @@
       "url": "https://entertainment.capitalone.com/events/7289999"
     },
     {
-      "id": "7290009",
-      "name": "NCAA Mens Hockey Tournament Loveland Regional - Session 2 (Date TBD)",
-      "date": "Mar 27 • 6:00pm",
-      "location": "Blue FCU Arena at The Ranch Events Complex • Loveland, CO",
-      "url": "https://entertainment.capitalone.com/events/7290009"
-    },
-    {
       "id": "7289754",
       "name": "NCAA Mens Hockey Tournament Fargo Regional - Session 2 (Date TBD)",
       "date": "Mar 27 • 11:59pm",
@@ -5034,11 +5020,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-16T23:47:47.731Z",
+  "lastSuccess": "2026-12-17T00:07:45.411Z",
   "lastError": {
     "at": "2026-12-15T15:47:37.724Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-16T23:47:47.731Z",
+  "lastPrimarySuccess": "2026-12-17T00:07:45.411Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
