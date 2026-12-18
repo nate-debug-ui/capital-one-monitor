@@ -32,7 +32,7 @@
     },
     "6455535": {
       "id": "6455535",
-      "name": "NCAA Womens Volleyball Championship - Finals (Louisville vs TBD)",
+      "name": "NCAA Womens Volleyball Championship - Finals (Louisville vs Pittsburgh)",
       "date": "Dec 20 • 2:30pm",
       "location": "Alamodome • San Antonio, TX",
       "url": "https://entertainment.capitalone.com/events/6455535"
@@ -4031,7 +4031,7 @@
     },
     {
       "id": "6455535",
-      "name": "NCAA Womens Volleyball Championship - Finals (Louisville vs TBD)",
+      "name": "NCAA Womens Volleyball Championship - Finals (Louisville vs Pittsburgh)",
       "date": "Dec 20 • 2:30pm",
       "location": "Alamodome • San Antonio, TX",
       "url": "https://entertainment.capitalone.com/events/6455535"
@@ -5013,11 +5013,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-18T05:27:51.008Z",
+  "lastSuccess": "2026-12-18T05:47:53.544Z",
   "lastError": {
     "at": "2026-12-15T15:47:37.724Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-18T05:27:51.008Z",
+  "lastPrimarySuccess": "2026-12-18T05:47:53.544Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
