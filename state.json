@@ -3953,13 +3953,6 @@
   },
   "previous": [
     {
-      "id": "6455533",
-      "name": "NCAA Womens Volleyball Championship - Semi Finals (Penn State vs Louisville, Wisconsin vs Pittsburgh)",
-      "date": "Dec 17 • 5:30pm",
-      "location": "Alamodome • San Antonio, TX",
-      "url": "https://entertainment.capitalone.com/events/6455533"
-    },
-    {
       "id": "7350117",
       "name": "Missouri Tigers at Indiana Hoosiers Mens Basketball",
       "date": "Dec 18 • 5:30pm",
@@ -5020,11 +5013,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-17T23:47:55.851Z",
+  "lastSuccess": "2026-12-18T00:07:56.205Z",
   "lastError": {
     "at": "2026-12-15T15:47:37.724Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-17T23:47:55.851Z",
+  "lastPrimarySuccess": "2026-12-18T00:07:56.205Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
