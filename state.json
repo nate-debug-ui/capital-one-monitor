@@ -3953,55 +3953,6 @@
   },
   "previous": [
     {
-      "id": "7852038",
-      "name": "Iowa Hawkeyes at Tennessee Vols (College Football Playoff First Round)",
-      "date": "Dec 19 • 12:00pm",
-      "location": "Neyland Stadium • Knoxville, TN",
-      "url": "https://entertainment.capitalone.com/events/7852038"
-    },
-    {
-      "id": "7283724",
-      "name": "HAMILTON at The National",
-      "date": "Dec 19 • 1:00pm",
-      "location": "National Theatre - DC • Washington DC, DC",
-      "url": "https://entertainment.capitalone.com/events/7283724"
-    },
-    {
-      "id": "7852104",
-      "name": "Boise State Broncos at Texas Longhorns (College Football Playoff First Round)",
-      "date": "Dec 19 • 2:30pm",
-      "location": "Darrell K Royal - Texas Memorial Stadium • Austin, TX",
-      "url": "https://entertainment.capitalone.com/events/7852104"
-    },
-    {
-      "id": "7719520",
-      "name": "Festive Dinner and NY Pops Holiday Performance",
-      "date": "Dec 19 • 5:30pm",
-      "location": "Carnegie Hall - Isaac Stern Auditorium • New York, NY",
-      "url": "https://entertainment.capitalone.com/events/7719520"
-    },
-    {
-      "id": "7283726",
-      "name": "HAMILTON at The National",
-      "date": "Dec 19 • 7:00pm",
-      "location": "National Theatre - DC • Washington DC, DC",
-      "url": "https://entertainment.capitalone.com/events/7283726"
-    },
-    {
-      "id": "7852118",
-      "name": "Texas Tech Red Raiders at Miami Hurricanes (College Football Playoff First Round)",
-      "date": "Dec 19 • 7:30pm",
-      "location": "Hard Rock Stadium • Miami Gardens, FL",
-      "url": "https://entertainment.capitalone.com/events/7852118"
-    },
-    {
-      "id": "7430127",
-      "name": "Gracie Abrams: The Look at My Life Tour (LA N3) (Cardholder Exclusives)",
-      "date": "Dec 19 • 8:00pm",
-      "location": "Kia Forum • Inglewood, CA",
-      "url": "https://entertainment.capitalone.com/events/7430127"
-    },
-    {
       "id": "7283738",
       "name": "HAMILTON at The National",
       "date": "Dec 20 • 1:00pm",
@@ -4992,11 +4943,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-19T23:56:35.902Z",
+  "lastSuccess": "2026-12-20T00:07:43.415Z",
   "lastError": {
     "at": "2026-12-18T22:07:21.548Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-19T23:56:35.902Z",
+  "lastPrimarySuccess": "2026-12-20T00:07:43.415Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
