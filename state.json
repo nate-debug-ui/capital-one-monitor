@@ -3953,27 +3953,6 @@
   },
   "previous": [
     {
-      "id": "7283738",
-      "name": "HAMILTON at The National",
-      "date": "Dec 20 • 1:00pm",
-      "location": "National Theatre - DC • Washington DC, DC",
-      "url": "https://entertainment.capitalone.com/events/7283738"
-    },
-    {
-      "id": "6455535",
-      "name": "NCAA Womens Volleyball Championship - Finals (Louisville vs Pittsburgh)",
-      "date": "Dec 20 • 2:30pm",
-      "location": "Alamodome • San Antonio, TX",
-      "url": "https://entertainment.capitalone.com/events/6455535"
-    },
-    {
-      "id": "7430133",
-      "name": "Gracie Abrams: The Look at My Life Tour (LA N4) (Cardholder Exclusives)",
-      "date": "Dec 20 • 8:00pm",
-      "location": "Kia Forum • Inglewood, CA",
-      "url": "https://entertainment.capitalone.com/events/7430133"
-    },
-    {
       "id": "7431082",
       "name": "Toronto Raptors at Washington Wizards",
       "date": "Dec 22 • 7:00pm",
@@ -4943,11 +4922,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-20T23:47:43.788Z",
+  "lastSuccess": "2026-12-21T00:07:39.155Z",
   "lastError": {
     "at": "2026-12-18T22:07:21.548Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-20T23:47:43.788Z",
+  "lastPrimarySuccess": "2026-12-21T00:07:39.155Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
