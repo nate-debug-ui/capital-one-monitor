@@ -4989,19 +4989,7 @@
       "url": "https://entertainment.capitalone.com/events/6752227"
     }
   ],
-  "pending": [
-    {
-      "key": "event-8076008",
-      "title": "New Capital One Exclusive: Vinous Icons NYC 2027: Walk Around Day 2",
-      "event": {
-        "id": "8076008",
-        "name": "Vinous Icons NYC 2027: Walk Around Day 2",
-        "date": "Feb 27 • 4:00pm",
-        "location": "Pier 60 • New York, NY",
-        "url": "https://entertainment.capitalone.com/events/8076008"
-      }
-    }
-  ],
+  "pending": [],
   "failures": 0,
   "failureEpisode": null,
   "lastSuccess": "2026-12-21T19:27:38.199Z",
