@@ -3949,6 +3949,41 @@
       "date": "Feb 21 • 9:00am",
       "location": "Riviera Country Club - CA • Pacific Palisades, CA",
       "url": "https://entertainment.capitalone.com/events/8044816"
+    },
+    "8075996": {
+      "id": "8075996",
+      "name": "Vinous Icons NYC 2027: Walk Around Tasting Day 1",
+      "date": "Feb 26 • 4:00pm",
+      "location": "Pier 60 • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8075996"
+    },
+    "8076000": {
+      "id": "8076000",
+      "name": "Vinous Icons NYC 2027: All Access Day 1",
+      "date": "Feb 26 • 2:30pm",
+      "location": "Pier 60 • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8076000"
+    },
+    "8076006": {
+      "id": "8076006",
+      "name": "Vinous Icons NYC 2027: 2-Day Full Access",
+      "date": "Feb 26 • 2:30am",
+      "location": "Pier 60 • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8076006"
+    },
+    "8076008": {
+      "id": "8076008",
+      "name": "Vinous Icons NYC 2027: Walk Around Day 2",
+      "date": "Feb 27 • 4:00pm",
+      "location": "Pier 60 • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8076008"
+    },
+    "8076012": {
+      "id": "8076012",
+      "name": "Vinous Icons NYC 2027: All Access Day 2",
+      "date": "Feb 27 • 10:00am",
+      "location": "Pier 60 • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8076012"
     }
   },
   "previous": [
@@ -4506,6 +4541,27 @@
       "url": "https://entertainment.capitalone.com/events/7857684"
     },
     {
+      "id": "8076006",
+      "name": "Vinous Icons NYC 2027: 2-Day Full Access",
+      "date": "Feb 26 • 2:30am",
+      "location": "Pier 60 • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8076006"
+    },
+    {
+      "id": "8076000",
+      "name": "Vinous Icons NYC 2027: All Access Day 1",
+      "date": "Feb 26 • 2:30pm",
+      "location": "Pier 60 • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8076000"
+    },
+    {
+      "id": "8075996",
+      "name": "Vinous Icons NYC 2027: Walk Around Tasting Day 1",
+      "date": "Feb 26 • 4:00pm",
+      "location": "Pier 60 • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8075996"
+    },
+    {
       "id": "7983714",
       "name": "Emanuel Ax, the New York Philharmonic, and dinner at Tatiana (Capital One Cardholder Exclusives)",
       "date": "Feb 26 • 5:30pm",
@@ -4525,6 +4581,20 @@
       "date": "Feb 26 • 8:00pm",
       "location": "Spectrum Center • Charlotte, NC",
       "url": "https://entertainment.capitalone.com/events/7430157"
+    },
+    {
+      "id": "8076012",
+      "name": "Vinous Icons NYC 2027: All Access Day 2",
+      "date": "Feb 27 • 10:00am",
+      "location": "Pier 60 • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8076012"
+    },
+    {
+      "id": "8076008",
+      "name": "Vinous Icons NYC 2027: Walk Around Day 2",
+      "date": "Feb 27 • 4:00pm",
+      "location": "Pier 60 • New York, NY",
+      "url": "https://entertainment.capitalone.com/events/8076008"
     },
     {
       "id": "7983716",
@@ -4919,14 +4989,70 @@
       "url": "https://entertainment.capitalone.com/events/6752227"
     }
   ],
-  "pending": [],
+  "pending": [
+    {
+      "key": "event-8076006",
+      "title": "New Capital One Exclusive: Vinous Icons NYC 2027: 2-Day Full Access",
+      "event": {
+        "id": "8076006",
+        "name": "Vinous Icons NYC 2027: 2-Day Full Access",
+        "date": "Feb 26 • 2:30am",
+        "location": "Pier 60 • New York, NY",
+        "url": "https://entertainment.capitalone.com/events/8076006"
+      }
+    },
+    {
+      "key": "event-8076000",
+      "title": "New Capital One Exclusive: Vinous Icons NYC 2027: All Access Day 1",
+      "event": {
+        "id": "8076000",
+        "name": "Vinous Icons NYC 2027: All Access Day 1",
+        "date": "Feb 26 • 2:30pm",
+        "location": "Pier 60 • New York, NY",
+        "url": "https://entertainment.capitalone.com/events/8076000"
+      }
+    },
+    {
+      "key": "event-8075996",
+      "title": "New Capital One Exclusive: Vinous Icons NYC 2027: Walk Around Tasting Day 1",
+      "event": {
+        "id": "8075996",
+        "name": "Vinous Icons NYC 2027: Walk Around Tasting Day 1",
+        "date": "Feb 26 • 4:00pm",
+        "location": "Pier 60 • New York, NY",
+        "url": "https://entertainment.capitalone.com/events/8075996"
+      }
+    },
+    {
+      "key": "event-8076012",
+      "title": "New Capital One Exclusive: Vinous Icons NYC 2027: All Access Day 2",
+      "event": {
+        "id": "8076012",
+        "name": "Vinous Icons NYC 2027: All Access Day 2",
+        "date": "Feb 27 • 10:00am",
+        "location": "Pier 60 • New York, NY",
+        "url": "https://entertainment.capitalone.com/events/8076012"
+      }
+    },
+    {
+      "key": "event-8076008",
+      "title": "New Capital One Exclusive: Vinous Icons NYC 2027: Walk Around Day 2",
+      "event": {
+        "id": "8076008",
+        "name": "Vinous Icons NYC 2027: Walk Around Day 2",
+        "date": "Feb 27 • 4:00pm",
+        "location": "Pier 60 • New York, NY",
+        "url": "https://entertainment.capitalone.com/events/8076008"
+      }
+    }
+  ],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-21T19:07:38.073Z",
+  "lastSuccess": "2026-12-21T19:27:38.199Z",
   "lastError": {
     "at": "2026-12-18T22:07:21.548Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-21T19:07:38.073Z",
+  "lastPrimarySuccess": "2026-12-21T19:27:38.199Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
