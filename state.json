@@ -3988,13 +3988,6 @@
   },
   "previous": [
     {
-      "id": "7826988",
-      "name": "Trailblazers vs. Wizards - Cardholder Suite",
-      "date": "Dec 26 • 1:00pm",
-      "location": "Capital One Arena • Washington, DC",
-      "url": "https://entertainment.capitalone.com/events/7826988"
-    },
-    {
       "id": "7983678",
       "name": "Fiesta Bowl CFP Quarterfinals (Capital One Cardholder Exclusives)",
       "date": "Dec 30 • 7:30pm",
@@ -4985,11 +4978,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-26T23:47:46.743Z",
+  "lastSuccess": "2026-12-27T00:07:48.603Z",
   "lastError": {
     "at": "2026-12-18T22:07:21.548Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-26T23:47:46.743Z",
+  "lastPrimarySuccess": "2026-12-27T00:07:48.603Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
