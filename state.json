@@ -424,21 +424,21 @@
     },
     "7289749": {
       "id": "7289749",
-      "name": "NCAA Mens Hockey Tournament Fargo Regional - All Sessions (Date TBD)",
+      "name": "NCAA Mens Hockey Tournament Fargo Regional - All Sessions (3/25 - 3/27)",
       "date": "Mar 25 • 10:59am",
       "location": "Scheels Arena • Fargo, ND",
       "url": "https://entertainment.capitalone.com/events/7289749"
     },
     "7289753": {
       "id": "7289753",
-      "name": "NCAA Mens Hockey Tournament Fargo Regional - Session 1 (Date TBD)",
+      "name": "NCAA Mens Hockey Tournament Fargo Regional - Session 1",
       "date": "Mar 25 • 11:59pm",
       "location": "Scheels Arena • Fargo, ND",
       "url": "https://entertainment.capitalone.com/events/7289753"
     },
     "7289754": {
       "id": "7289754",
-      "name": "NCAA Mens Hockey Tournament Fargo Regional - Session 2 (Date TBD)",
+      "name": "NCAA Mens Hockey Tournament Fargo Regional - Session 2",
       "date": "Mar 27 • 11:59pm",
       "location": "Scheels Arena • Fargo, ND",
       "url": "https://entertainment.capitalone.com/events/7289754"
@@ -4752,7 +4752,7 @@
     },
     {
       "id": "7289749",
-      "name": "NCAA Mens Hockey Tournament Fargo Regional - All Sessions (Date TBD)",
+      "name": "NCAA Mens Hockey Tournament Fargo Regional - All Sessions (3/25 - 3/27)",
       "date": "Mar 25 • 10:59am",
       "location": "Scheels Arena • Fargo, ND",
       "url": "https://entertainment.capitalone.com/events/7289749"
@@ -4773,7 +4773,7 @@
     },
     {
       "id": "7289753",
-      "name": "NCAA Mens Hockey Tournament Fargo Regional - Session 1 (Date TBD)",
+      "name": "NCAA Mens Hockey Tournament Fargo Regional - Session 1",
       "date": "Mar 25 • 11:59pm",
       "location": "Scheels Arena • Fargo, ND",
       "url": "https://entertainment.capitalone.com/events/7289753"
@@ -4794,7 +4794,7 @@
     },
     {
       "id": "7289754",
-      "name": "NCAA Mens Hockey Tournament Fargo Regional - Session 2 (Date TBD)",
+      "name": "NCAA Mens Hockey Tournament Fargo Regional - Session 2",
       "date": "Mar 27 • 11:59pm",
       "location": "Scheels Arena • Fargo, ND",
       "url": "https://entertainment.capitalone.com/events/7289754"
@@ -4978,11 +4978,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-29T21:07:43.104Z",
+  "lastSuccess": "2026-12-29T21:27:40.270Z",
   "lastError": {
     "at": "2026-12-18T22:07:21.548Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-29T21:07:43.104Z",
+  "lastPrimarySuccess": "2026-12-29T21:27:40.270Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
