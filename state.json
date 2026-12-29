@@ -445,15 +445,15 @@
     },
     "7289997": {
       "id": "7289997",
-      "name": "NCAA Mens Hockey Tournament Loveland Regional - All Session (Date TBD)",
-      "date": "Mar 27 • 1:29pm",
+      "name": "NCAA Mens Hockey Tournament Loveland Regional - All Session",
+      "date": "Mar 26 • 11:29am",
       "location": "Blue FCU Arena at The Ranch Events Complex • Loveland, CO",
       "url": "https://entertainment.capitalone.com/events/7289997"
     },
     "7289999": {
       "id": "7289999",
-      "name": "NCAA Mens Hockey Tournament Loveland Regional - Session 1 (Date TBD)",
-      "date": "Mar 27 • 2:30pm",
+      "name": "NCAA Mens Hockey Tournament Loveland Regional - Session 1",
+      "date": "Mar 26 • 12:30pm",
       "location": "Blue FCU Arena at The Ranch Events Complex • Loveland, CO",
       "url": "https://entertainment.capitalone.com/events/7289999"
     },
@@ -4780,15 +4780,15 @@
     },
     {
       "id": "7289997",
-      "name": "NCAA Mens Hockey Tournament Loveland Regional - All Session (Date TBD)",
-      "date": "Mar 27 • 1:29pm",
+      "name": "NCAA Mens Hockey Tournament Loveland Regional - All Session",
+      "date": "Mar 26 • 11:29am",
       "location": "Blue FCU Arena at The Ranch Events Complex • Loveland, CO",
       "url": "https://entertainment.capitalone.com/events/7289997"
     },
     {
       "id": "7289999",
-      "name": "NCAA Mens Hockey Tournament Loveland Regional - Session 1 (Date TBD)",
-      "date": "Mar 27 • 2:30pm",
+      "name": "NCAA Mens Hockey Tournament Loveland Regional - Session 1",
+      "date": "Mar 26 • 12:30pm",
       "location": "Blue FCU Arena at The Ranch Events Complex • Loveland, CO",
       "url": "https://entertainment.capitalone.com/events/7289999"
     },
@@ -4978,11 +4978,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-29T20:47:39.336Z",
+  "lastSuccess": "2026-12-29T21:07:43.104Z",
   "lastError": {
     "at": "2026-12-18T22:07:21.548Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-29T20:47:39.336Z",
+  "lastPrimarySuccess": "2026-12-29T21:07:43.104Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
