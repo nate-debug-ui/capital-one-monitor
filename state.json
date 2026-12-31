@@ -3988,13 +3988,6 @@
   },
   "previous": [
     {
-      "id": "7983678",
-      "name": "Fiesta Bowl CFP Quarterfinals (Capital One Cardholder Exclusives)",
-      "date": "Dec 30 • 7:30pm",
-      "location": "State Farm Stadium • Glendale, AZ",
-      "url": "https://entertainment.capitalone.com/events/7983678"
-    },
-    {
       "id": "7719547",
       "name": "Discover NHL Winter Classic Premium Seating",
       "date": "Dec 31 • 4:00pm",
@@ -4978,11 +4971,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2026-12-30T23:47:36.695Z",
+  "lastSuccess": "2026-12-31T00:07:42.141Z",
   "lastError": {
     "at": "2026-12-18T22:07:21.548Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2026-12-30T23:47:36.695Z",
+  "lastPrimarySuccess": "2026-12-31T00:07:42.141Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
