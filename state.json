@@ -3988,27 +3988,6 @@
   },
   "previous": [
     {
-      "id": "7983680",
-      "name": "Rose Bowl CFP Quarterfinals (Capital One Cardholder Exclusives)",
-      "date": "Jan 1 • 3:00pm",
-      "location": "Rose Bowl Stadium • Pasadena, CA",
-      "url": "https://entertainment.capitalone.com/events/7983680"
-    },
-    {
-      "id": "7983684",
-      "name": "Cotton Bowl CFP Quarterfinals (Capital One Cardholder Exclusives)",
-      "date": "Jan 1 • 11:59pm",
-      "location": "AT&T Stadium • Arlington, TX",
-      "url": "https://entertainment.capitalone.com/events/7983684"
-    },
-    {
-      "id": "7983682",
-      "name": "Peach Bowl CFP Quarterfinals (Capital One Cardholder Exclusives)",
-      "date": "Jan 1 • 11:59pm",
-      "location": "Mercedes-Benz Stadium • Atlanta, GA",
-      "url": "https://entertainment.capitalone.com/events/7983682"
-    },
-    {
       "id": "7026100",
       "name": "Michigan Wolverines at Nebraska Cornhuskers Mens Basketball",
       "date": "Jan 5 • 6:00pm",
@@ -4964,11 +4943,11 @@
   "pending": [],
   "failures": 0,
   "failureEpisode": null,
-  "lastSuccess": "2027-01-01T23:47:38.235Z",
+  "lastSuccess": "2027-01-02T00:07:43.213Z",
   "lastError": {
     "at": "2026-12-18T22:07:21.548Z",
     "message": "Listings changed during pagination"
   },
-  "lastPrimarySuccess": "2027-01-01T23:47:38.235Z",
+  "lastPrimarySuccess": "2027-01-02T00:07:43.213Z",
   "primaryWatchStartedAt": "2026-11-26T17:27:48.825Z"
 }
